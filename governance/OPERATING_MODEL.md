@@ -34,9 +34,10 @@ evidence, and successful deployment are separate assertions.
    security decisions. Apply additional constraints that do not contradict
    higher authority. Never infer owner approval from README, agent instructions,
    a tool output or a locally modified policy file.
-3. Run the applicable Qortara checks using a **qualified actual host/local
-   runtime**, record exact version, checkout and findings. Hosted evaluation of
-   caller-supplied content is only a supplied-data result.
+3. Use the applicable governance access path: portable, connected Qortara, or
+   qualified native Qortara. Run any independently required checks on an
+   authorized host and record the actual revision and findings. Hosted
+   evaluation of supplied content is not a native repository audit.
 4. Compare requirements to **effective GitHub controls** and the current
    expected/executed CI contexts. A check required under a stale name is a
    configuration defect, not proof of enforcement; a green run from a previous
@@ -54,10 +55,10 @@ reviews in its current tier table.
 [UORust's accepted root governance](https://github.com/UOR-Foundation/UORust/blob/main/GOVERNANCE.md)
 additionally requires owner approval and pinned-SDK acceptance. Do not
 generalize either one to all repositories or silently weaken the local policy.
-The
-[template's Qortara owner-action register](https://github.com/UOR-Foundation/template/blob/main/docs/qortara/governance-actions/external-instruction-lock-8931c560d6673f1b327e.json)
-also records unresolved independent-lock acceptance. Such a record is not an
-accepted exception.
+The Template's historical independent-lock record was superseded for that
+repository by its
+[accepted neutral transition](https://github.com/UOR-Foundation/template/issues/121#issuecomment-7604160205).
+That decision does not waive other repositories' applicable independent locks.
 
 ## Standard control domains
 
@@ -99,17 +100,18 @@ without its owner-controlled process.
 1. Classify repository purpose, tier, lifecycle, contributions, owner and
    authority. Record who actually accepted these decisions; unresolved answers
    stay open.
-2. Start with the
-   [Foundation template](https://github.com/UOR-Foundation/template) **when its
-   Prism/model contract applies**. For other projects, adopt Foundation policy
-   and applicable Qortara onboarding without forcing Prism assumptions.
+2. Start with the technology-neutral
+   [Foundation template](https://github.com/UOR-Foundation/template) and its
+   committed reusable seed. Adapt the structure to the repository's tier,
+   lifecycle, and existing accepted requirements. Existing product-specific
+   contracts and historical pins remain separate.
 3. Create/verify required files and contribution/security intake. Preview
    Qortara initialization before any authorized host write; preserve existing
    instructions, records and independent locks. Populate architecture owner
    register and exact accepted ADR references.
-4. Pin accepted template/SDK/tool revisions and Qortara runtime identity; verify
-   checks against an actual checkout. An MCP evaluator is not a native
-   repository audit.
+4. Record the selected seed revision and any applicable product or tool pins.
+   Verify checks against the actual checkout. Use a qualified Qortara host
+   where applicable; an MCP evaluator is not a native repository audit.
 5. Configure effective GitHub rulesets, real required contexts and
    CODEOWNERS/reviews matching the accepted policy. Replay positive and negative
    scenarios: docs-only, source/security, malformed, stale-head, merge-group and
