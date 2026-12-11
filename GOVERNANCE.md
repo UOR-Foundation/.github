@@ -1,8 +1,8 @@
 # Repository governance
 
 The authoritative organization-wide policy is the
-[Foundation Governance Framework](governance/GOVERNANCE.md). This root entrypoint
-routes contributors to the existing policy; it does not establish a second
+[Foundation Governance Framework](governance/GOVERNANCE.md). This entrypoint
+routes contributors to the existing policy. It does not establish a second
 framework, new exceptions, or new owner appointments.
 
 - [Repository standards](STANDARDS.md)

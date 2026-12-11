@@ -11,10 +11,9 @@ policy authority.
 
 ## Governance access
 
-Use the portable path through the accepted documents, GitHub issue and PR
-records, and actual checks. Qortara Logic is the preferred optional automation
-integration. On a connected host, discover its actual capabilities and consult
-the [canonical plugin](https://github.com/MythologIQ-Labs-LLC/qortara-logic-plugin).
+Use the portable path through accepted documents, GitHub records, and checks. Qortara Logic is the preferred optional automation
+integration. On a connected host, discover its actual capabilities and consult the
+[canonical plugin](https://github.com/MythologIQ-Labs-LLC/qortara-logic-plugin).
 The hosted MCP endpoint is `https://api.qortara.com/mcp`. A qualified native
 host may use its installed and authorized runtime. Do not mandate a particular
 tool absent an accepted applicable requirement. Install and authenticate only

@@ -2,10 +2,8 @@
 
 Use the repository's existing lint and governance test workflow.
 
-- Node.js 22 and the committed package lock: run
-  `npm ci --ignore-scripts --no-audit --no-fund`.
-- `npm run lint` checks Markdown formatting, Markdown rules, and governance
-  tooling tests. The existing
+- Use Node.js 22 and run `npm ci --ignore-scripts --no-audit --no-fund`.
+- Run `npm run lint` for Markdown and governance tooling tests. The existing
   [lint workflow](.github/workflows/lint.yml) executes this command.
 - Inspect the actual trusted check, revision, and applicable provider settings
   independently. A passing lint run is not proof of policy acceptance, effective
