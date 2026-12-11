@@ -9,9 +9,9 @@
 [Repository map](#repository-map) ·
 [Contributing](#governance-and-participation)
 
-Digital information often has different names and descriptions across
-programs. That makes it harder to tell whether two systems are working with
-the same object or whether a technical claim has been checked.
+Digital information often has different names and descriptions across programs.
+That makes it harder to tell whether two systems are working with the same
+object or whether a technical claim has been checked.
 
 The Universal Object Reference (UOR) framework explores shared rules for
 identifying and describing digital objects. The UOR Foundation stewards that
@@ -100,8 +100,8 @@ status.
   vocabulary, generated interfaces, and framework-level checks.
 - [UOR Conformance](https://github.com/UOR-Foundation/uor-conformance):
   standards-program scaffold for conformance profiles and test vectors.
-- [UOR V&V](https://github.com/UOR-Foundation/uor-vv): standards-program
-  scaffold for verification and validation requirements.
+- [UOR-VV](https://github.com/UOR-Foundation/uor-vv): standards-program scaffold
+  for verification and validation requirements.
 - [UOR NANDA](https://github.com/UOR-Foundation/uor-nanda): proposed Nanda Town
   interoperability program and verification gates; a standards scaffold.
 
@@ -151,8 +151,8 @@ status.
 ### Other repositories and upstream forks
 
 These repositories are part of the organization's public inventory, but their
-roles or upstream ownership differ from the core UOR product map. Their
-presence does not imply a UOR release, dependency or certification.
+roles or upstream ownership differ from the core UOR product map. Their presence
+does not imply a UOR release, dependency or certification.
 
 - [The Foundry](https://github.com/UOR-Foundation/The-Foundry): fork of the
   PhaseMirror Foundry project; see its own identity and verification scope.
@@ -172,9 +172,9 @@ for additional tooling, research, and project-specific sources.
 
 **Your first contribution:** choose a project above, read its README and current
 limitations, then review its open issues and contribution rules. A successful
-first pass identifies one relevant project, its documented first-use path,
-and the evidence or limitations governing that path. For an organization-wide
-policy change, start with the documents below.
+first pass identifies one relevant project, its documented first-use path, and
+the evidence or limitations governing that path. For an organization-wide policy
+change, start with the documents below.
 
 Foundation policies and contributor instructions are maintained in the linked
 documents.

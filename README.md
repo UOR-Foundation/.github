@@ -9,8 +9,8 @@
 [Projects](profile/README.md) · [Participate](#how-to-participate)
 
 Open-source contributors need to know which projects to use, who makes
-decisions, and what evidence supports technical claims. Common rules make
-those responsibilities easier to understand across the UOR ecosystem.
+decisions, and what evidence supports technical claims. Common rules make those
+responsibilities easier to understand across the UOR ecosystem.
 
 This repository is the Foundation's GitHub entry point for governance,
 contribution, standards and project lifecycle information. It is not the
@@ -71,8 +71,8 @@ lifecycle review, standards, and contributor support.
 3. Start a contribution or open a project discussion in
    [Discussions](https://github.com/orgs/UOR-Foundation/discussions).
 
-You have completed this first pass when you can name the repository you want
-to contribute to, identify its current project status and find the rules for
+You have completed this first pass when you can name the repository you want to
+contribute to, identify its current project status and find the rules for
 submitting a change. No software installation is needed for this reading path.
 
 ## Organization-wide Governance Reporting
