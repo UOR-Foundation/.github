@@ -17,11 +17,11 @@ authority; this history is not a substitute for an accepted owner decision.
 
 - Owner-directed rollout is recorded in
   [issue #19](https://github.com/UOR-Foundation/.github/issues/19).
-- Baseline: five of 46 initialized, non-archived repositories have all six
-  core root governance paths. This is a structural observation only.
-- Expected benefit: consistent governance discovery and prevention of
-  structural drift without weakening product verification. Actual enforcement
-  coverage and operational ROI remain unverified until rollout readback.
+- Baseline: five of 46 initialized, non-archived repositories have all six core
+  root governance paths. This is a structural observation only.
+- Expected benefit: consistent governance discovery and prevention of structural
+  drift without weakening product verification. Actual enforcement coverage and
+  operational ROI remain unverified until rollout readback.
 
 ## [2.2] — 2026-11-15
 

@@ -4,15 +4,16 @@ Read [GOVERNANCE.md](GOVERNANCE.md), [SECURITY.md](SECURITY.md),
 [ARCHITECTURE_INDEX.md](ARCHITECTURE_INDEX.md), and
 [VERIFICATION.md](VERIFICATION.md) before governed work.
 
-This repository publishes the Foundation-wide policy, contribution defaults,
-and lifecycle process. Preserve their existing authority and amendment
-boundaries. The neutral Template is a reference implementation, not a second
-policy authority.
+This repository publishes the Foundation-wide policy, contribution defaults, and
+lifecycle process. Preserve their existing authority and amendment boundaries.
+The neutral Template is a reference implementation, not a second policy
+authority.
 
 ## Governance access
 
-Use the portable path through accepted documents, GitHub records, and checks. Qortara Logic is the preferred optional automation
-integration. On a connected host, discover its actual capabilities and consult the
+Use the portable path through accepted documents, GitHub records, and checks.
+Qortara Logic is the preferred optional automation integration. On a connected
+host, discover its actual capabilities and consult the
 [canonical plugin](https://github.com/MythologIQ-Labs-LLC/qortara-logic-plugin).
 The hosted MCP endpoint is `https://api.qortara.com/mcp`. A qualified native
 host may use its installed and authorized runtime. Do not mandate a particular

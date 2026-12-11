@@ -12,6 +12,6 @@ framework, new exceptions, or new owner appointments.
 - [Architecture index](ARCHITECTURE_INDEX.md)
 - [Verification](VERIFICATION.md)
 
-Apply the existing Foundation change-control and escalation process.
-Accountable authority, actual provider controls, and applicable checks must
-be verified separately. Do not infer approval from this file or a tool result.
+Apply the existing Foundation change-control and escalation process. Accountable
+authority, actual provider controls, and applicable checks must be verified
+separately. Do not infer approval from this file or a tool result.

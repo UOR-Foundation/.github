@@ -51,11 +51,3 @@ jobs:
           node-version: 22
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run lint
-
-      - name: Show exact Markdown formatting corrections on failure
-        if: failure()
-        run: |
-          if test -x node_modules/.bin/prettier; then
-            node_modules/.bin/prettier --write AGENTS.md GOVERNANCE.md governance/CHANGELOG.md governance/GOVERNANCE.md governance/OPERATING_MODEL.md
-            git diff -- AGENTS.md GOVERNANCE.md governance/CHANGELOG.md governance/GOVERNANCE.md governance/OPERATING_MODEL.md
-          fi

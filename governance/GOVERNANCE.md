@@ -103,8 +103,8 @@ applicable. Adapt existing files instead of replacing their valid content.
 
 For every initialized, non-archived repository, maintain root `GOVERNANCE.md`,
 `SECURITY.md`, `AGENTS.md`, `CLAUDE.md`, `ARCHITECTURE_INDEX.md`, and
-`VERIFICATION.md`, plus an architecture owner register at `docs/README.md` or
-an explicitly linked equivalent. Maintain applicable contribution and review
+`VERIFICATION.md`, plus an architecture owner register at `docs/README.md` or an
+explicitly linked equivalent. Maintain applicable contribution and review
 templates through local files or the Foundation defaults. Keep the tier-specific
 requirements in Sections 6.1 and 6.2 and any independently accepted stronger
 controls.
@@ -121,8 +121,8 @@ duplicating assurance. Verify effective GitHub enforcement and actual check
 results; semantic adequacy and authority require separate review. Track
 alignment and exceptions in the
 [Foundation rollout issue](https://github.com/UOR-Foundation/.github/issues/19).
-New repositories establish the baseline during onboarding; archived
-repositories remain read-only and must align before returning to active work.
+New repositories establish the baseline during onboarding; archived repositories
+remain read-only and must align before returning to active work.
 
 ## 7. Change Control & Contribution Workflow
 

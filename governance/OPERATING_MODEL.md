@@ -55,12 +55,14 @@ reviews in its current tier table.
 [UORust's accepted root governance](https://github.com/UOR-Foundation/UORust/blob/main/GOVERNANCE.md)
 additionally requires owner approval and pinned-SDK acceptance. Do not
 generalize either one to all repositories or silently weaken the local policy.
-The [accepted neutral transition](https://github.com/UOR-Foundation/template/issues/121#issuecomment-7604160205)
-and [subsequent owner rollout direction](https://github.com/UOR-Foundation/.github/issues/19#issuecomment-7607017030)
-supersede the legacy universal Template contracts across the Foundation.
-Retire obsolete Template-only policy and lock enforcement coherently; preserve
-historical evidence, independently applicable product specifications and SDK
-or dependency pins. Do not remove valid product checks or bypass protection.
+The
+[accepted neutral transition](https://github.com/UOR-Foundation/template/issues/121#issuecomment-7604160205)
+and
+[subsequent owner rollout direction](https://github.com/UOR-Foundation/.github/issues/19#issuecomment-7607017030)
+supersede the legacy universal Template contracts across the Foundation. Retire
+obsolete Template-only policy and lock enforcement coherently; preserve
+historical evidence, independently applicable product specifications and SDK or
+dependency pins. Do not remove valid product checks or bypass protection.
 
 ## Standard control domains
 
@@ -78,8 +80,8 @@ exact revision/time**, **evaluation result**, **owner**, **exception/expiry**,
 
 ### Common minimum and tier differences
 
-Framework v2.3 requires a README and license at all tiers. At Tier 1 and Tier
-2 it also requires CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, CODEOWNERS and CI.
+Framework v2.3 requires a README and license at all tiers. At Tier 1 and Tier 2
+it also requires CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, CODEOWNERS and CI.
 Tier 3 requires README and LICENSE, with other files generally recommended or
 optional and CI/reviews subject to published tier rules. Tier 4 has lighter
 baseline hygiene. Tier 1–3 default to PR-required and required status checks,
@@ -113,8 +115,8 @@ applicable product and dependency integrity controls.
    instructions, records and independently applicable product pins. Populate the
    architecture owner register and exact accepted ADR references.
 4. Record the selected seed revision and any applicable product or tool pins.
-   Verify checks against the actual checkout. Use a qualified Qortara host
-   where applicable; an MCP evaluator is not a native repository audit.
+   Verify checks against the actual checkout. Use a qualified Qortara host where
+   applicable; an MCP evaluator is not a native repository audit.
 5. Configure effective GitHub rulesets, real required contexts and
    CODEOWNERS/reviews matching the accepted policy. Replay positive and negative
    scenarios: docs-only, source/security, malformed, stale-head, merge-group and
