@@ -1,0 +1,19 @@
+# Documentation and architecture register
+
+This register routes to existing sources rather than duplicating them.
+Accountable roles and actual appointments are recorded in
+[MAINTAINERS.md](../MAINTAINERS.md) and authenticated decisions. No new
+appointment is implied.
+
+- [Foundation policy](../governance/GOVERNANCE.md): organization owners control
+  amendments.
+- [Standards](../STANDARDS.md): repository conventions and tier requirements.
+- [Operating model](../governance/OPERATING_MODEL.md): explanatory governance
+  integration and enforcement boundaries.
+- [Technical Oversight Committee process](../toc/README.md): lifecycle and
+  project review.
+- [Conformance reporting](../governance/CONFORMANCE_REPORTING.md): observable
+  governance evidence and reporting.
+- [Governance tooling](../governance/tools/README.md): read-only provider
+  proposals and qualification.
+- [Verification](../VERIFICATION.md): existing repository checks.

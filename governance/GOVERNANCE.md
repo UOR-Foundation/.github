@@ -2,7 +2,7 @@
 
 | Property     | Value                              |
 | ------------ | ---------------------------------- |
-| Version      | 2.2                                |
+| Version      | 2.3                                |
 | Status       | Active                             |
 | Scope        | `github.com/UOR-Foundation`        |
 | Owner        | UOR Foundation Organization Owners |
@@ -93,6 +93,36 @@ It applies to:
 | Approving reviews required |   0    |   0    |   0    |   0    |
 | Status checks required     |  Yes   |  Yes   |  Yes   |  Opt   |
 | Force push allowed         |   No   |   No   |   No   |   No   |
+
+### 6.3 Common governance alignment
+
+Every Foundation repository must adopt the technology-neutral
+[UOR Template](https://github.com/UOR-Foundation/template) governance structure.
+Existing project-specific authority, architecture, and verification remain
+applicable. Adapt existing files instead of replacing their valid content.
+
+For every initialized, non-archived repository, maintain root `GOVERNANCE.md`,
+`SECURITY.md`, `AGENTS.md`, `CLAUDE.md`, `ARCHITECTURE_INDEX.md`, and
+`VERIFICATION.md`, plus an architecture owner register at `docs/README.md` or an
+explicitly linked equivalent. Maintain applicable contribution and review
+templates through local files or the Foundation defaults. Keep the tier-specific
+requirements in Sections 6.1 and 6.2 and any independently accepted stronger
+controls.
+
+Qortara Logic is the preferred governance automation integration. Portable
+governance remains available; no universal CLI, plugin, language, SDK, or
+runtime dependency is imposed. Legacy universal Template contracts and
+Template-only locks are superseded. Preserve valid product specifications,
+dependency pins, product gates, and historical evidence.
+
+Use an applicable required CI check to prevent removal or invalidation of the
+structural baseline. Prefer integrating the check into existing CI rather than
+duplicating assurance. Verify effective GitHub enforcement and actual check
+results; semantic adequacy and authority require separate review. Track
+alignment and exceptions in the
+[Foundation rollout issue](https://github.com/UOR-Foundation/.github/issues/19).
+New repositories establish the baseline during onboarding; archived repositories
+remain read-only and must align before returning to active work.
 
 ## 7. Change Control & Contribution Workflow
 

@@ -2,7 +2,7 @@
 
 **Status:** explanatory reference, not a policy amendment or a certification.
 **Scope:** UOR-Foundation GitHub organization. **Baseline:**
-[Governance Framework v2.2](GOVERNANCE.md) and
+[Governance Framework v2.3](GOVERNANCE.md) and
 [Repository Standards](../STANDARDS.md). **Tracking:**
 [governance reporting #19](https://github.com/UOR-Foundation/.github/issues/19).
 
@@ -16,14 +16,14 @@ enforced**. A local project may have stricter accepted policy or a distinct
 technical toolchain. Documentation, Qortara evaluator results, green CI, signed
 evidence, and successful deployment are separate assertions.
 
-| Layer                            | Source or owner                                                                                                                                                                                                                                                                                           | Role                                                                                                                                | What it cannot prove by itself                                                                                        |
-| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Foundation organizational policy | [Governance Framework v2.2](GOVERNANCE.md), [STANDARDS.md](../STANDARDS.md), [SECURITY.md](../SECURITY.md), [TOC process](../toc/README.md); organization owners control amendments                                                                                                                       | Tier rules, minimum files, branch/review expectations, licensing, security and lifecycle                                            | That GitHub's active branch rules and jobs match the prose                                                            |
-| Repository owner decisions       | Accepted root `GOVERNANCE.md`, `SECURITY.md`, architecture register and owner-authenticated decisions/exception records                                                                                                                                                                                   | Additional controls, reviewers, scoped approval, exception and escalation authority                                                 | That anyone named in a file accepted its contents; mere text is not identity verification                             |
-| Qortara governance               | [Qortara repository onboarding](https://github.com/MythologIQ-Labs-LLC/qortara-logic/blob/main/docs/technical/repository-onboarding.md), [host/authority boundary](https://github.com/MythologIQ-Labs-LLC/qortara-logic/blob/main/docs/technical/hosts-and-authority.md) and an explicitly pinned runtime | Mandatory repository documents, architecture routing, applicability/policy assessment, immutable evidence workflows where supported | Host-level prevention, owner approval, actual checkout inspection from a remote read-only evaluator                   |
-| Project/template contract        | [UOR template](https://github.com/UOR-Foundation/template), `uor/template-contract/1`, `template.lock`, `prismpm.lock`, model-specific requirements                                                                                                                                                       | Repeatable initialization and app-specific modeled CI; tested source-to-output contract                                             | That every Foundation repository is a Prism consumer or has adopted the template at its current revision              |
-| Effective technical enforcement  | GitHub rulesets/branch protection, CODEOWNERS, CI job/check identities, trusted build/release controls                                                                                                                                                                                                    | Makes applicable obligations technically unavoidable                                                                                | Product acceptance, authority not represented in platform controls, or valid evidence beyond checks that actually ran |
-| Report and change register       | [Conformance reporting protocol](CONFORMANCE_REPORTING.md), [change impact template](CHANGE_IMPACT_TEMPLATE.md)                                                                                                                                                                                           | Explain expected versus verified current state, exception, historical changes and measured benefit                                  | Authoritative policy, verified Qortara attestation or automatic merge permission                                      |
+| Layer                                  | Source or owner                                                                                                                                                                                                                                                                                           | Role                                                                                                                                | What it cannot prove by itself                                                                                        |
+| -------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Foundation organizational policy       | [Governance Framework v2.3](GOVERNANCE.md), [STANDARDS.md](../STANDARDS.md), [SECURITY.md](../SECURITY.md), [TOC process](../toc/README.md); organization owners control amendments                                                                                                                       | Tier rules, minimum files, branch/review expectations, licensing, security and lifecycle                                            | That GitHub's active branch rules and jobs match the prose                                                            |
+| Repository owner decisions             | Accepted root `GOVERNANCE.md`, `SECURITY.md`, architecture register and owner-authenticated decisions/exception records                                                                                                                                                                                   | Additional controls, reviewers, scoped approval, exception and escalation authority                                                 | That anyone named in a file accepted its contents; mere text is not identity verification                             |
+| Qortara governance                     | [Qortara repository onboarding](https://github.com/MythologIQ-Labs-LLC/qortara-logic/blob/main/docs/technical/repository-onboarding.md), [host/authority boundary](https://github.com/MythologIQ-Labs-LLC/qortara-logic/blob/main/docs/technical/hosts-and-authority.md) and an explicitly pinned runtime | Mandatory repository documents, architecture routing, applicability/policy assessment, immutable evidence workflows where supported | Host-level prevention, owner approval, actual checkout inspection from a remote read-only evaluator                   |
+| Neutral template and product contracts | [UOR template](https://github.com/UOR-Foundation/template), project-owned specifications and applicable SDK/dependency pins                                                                                                                                                                               | Reusable governance structure and independent product assurance                                                                     | That a copied file establishes authority or product qualification                                                     |
+| Effective technical enforcement        | GitHub rulesets/branch protection, CODEOWNERS, CI job/check identities, trusted build/release controls                                                                                                                                                                                                    | Makes applicable obligations technically unavoidable                                                                                | Product acceptance, authority not represented in platform controls, or valid evidence beyond checks that actually ran |
+| Report and change register             | [Conformance reporting protocol](CONFORMANCE_REPORTING.md), [change impact template](CHANGE_IMPACT_TEMPLATE.md)                                                                                                                                                                                           | Explain expected versus verified current state, exception, historical changes and measured benefit                                  | Authoritative policy, verified Qortara attestation or automatic merge permission                                      |
 
 ### Precedence and conflicts
 
@@ -34,9 +34,10 @@ evidence, and successful deployment are separate assertions.
    security decisions. Apply additional constraints that do not contradict
    higher authority. Never infer owner approval from README, agent instructions,
    a tool output or a locally modified policy file.
-3. Run the applicable Qortara checks using a **qualified actual host/local
-   runtime**, record exact version, checkout and findings. Hosted evaluation of
-   caller-supplied content is only a supplied-data result.
+3. Use the applicable governance access path: portable, connected Qortara, or
+   qualified native Qortara. Run any independently required checks on an
+   authorized host and record the actual revision and findings. Hosted
+   evaluation of supplied content is not a native repository audit.
 4. Compare requirements to **effective GitHub controls** and the current
    expected/executed CI contexts. A check required under a stale name is a
    configuration defect, not proof of enforcement; a green run from a previous
@@ -49,15 +50,19 @@ evidence, and successful deployment are separate assertions.
    change control. This page is a map of existing policy and evaluation
    protocol, not a new authority granting exceptions.
 
-**Example of a real distinction:** Framework v2.2 has zero mandatory approving
+**Example of a real distinction:** Framework v2.3 has zero mandatory approving
 reviews in its current tier table.
 [UORust's accepted root governance](https://github.com/UOR-Foundation/UORust/blob/main/GOVERNANCE.md)
 additionally requires owner approval and pinned-SDK acceptance. Do not
 generalize either one to all repositories or silently weaken the local policy.
 The
-[template's Qortara owner-action register](https://github.com/UOR-Foundation/template/blob/main/docs/qortara/governance-actions/external-instruction-lock-8931c560d6673f1b327e.json)
-also records unresolved independent-lock acceptance. Such a record is not an
-accepted exception.
+[accepted neutral transition](https://github.com/UOR-Foundation/template/issues/121#issuecomment-7604160205)
+and
+[subsequent owner rollout direction](https://github.com/UOR-Foundation/.github/issues/19#issuecomment-7607017030)
+supersede the legacy universal Template contracts across the Foundation. Retire
+obsolete Template-only policy and lock enforcement coherently; preserve
+historical evidence, independently applicable product specifications and SDK or
+dependency pins. Do not remove valid product checks or bypass protection.
 
 ## Standard control domains
 
@@ -75,8 +80,8 @@ exact revision/time**, **evaluation result**, **owner**, **exception/expiry**,
 
 ### Common minimum and tier differences
 
-Framework v2.2 `6 requires a README and license at all tiers. At Tier 1 and Tier
-2 it also requires CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, CODEOWNERS and CI.
+Framework v2.3 requires a README and license at all tiers. At Tier 1 and Tier 2
+it also requires CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, CODEOWNERS and CI.
 Tier 3 requires README and LICENSE, with other files generally recommended or
 optional and CI/reviews subject to published tier rules. Tier 4 has lighter
 baseline hygiene. Tier 1–3 default to PR-required and required status checks,
@@ -91,25 +96,27 @@ Qortara's qualified local baseline additionally requires meaningful root
 register where applicable. These requirements are **Qortara runtime policy**,
 not evidence that every current repository already passes. Unknown owner answers
 remain `NOT_ESTABLISHED`. Never seed fabricated ledger events, invent security
-contacts, choose a license for the owner or rewrite an independent template lock
-without its owner-controlled process.
+contacts, or choose a license for the owner. Retire obsolete Template locks
+rather than rehashing them to legitimize changes. Preserve independently
+applicable product and dependency integrity controls.
 
 ## Replicating into a new repository
 
 1. Classify repository purpose, tier, lifecycle, contributions, owner and
    authority. Record who actually accepted these decisions; unresolved answers
    stay open.
-2. Start with the
-   [Foundation template](https://github.com/UOR-Foundation/template) **when its
-   Prism/model contract applies**. For other projects, adopt Foundation policy
-   and applicable Qortara onboarding without forcing Prism assumptions.
+2. Start with the technology-neutral
+   [Foundation template](https://github.com/UOR-Foundation/template) and its
+   committed reusable seed. Adapt the structure to the repository's tier,
+   lifecycle, and existing accepted requirements. Existing product-specific
+   contracts and historical pins remain separate.
 3. Create/verify required files and contribution/security intake. Preview
    Qortara initialization before any authorized host write; preserve existing
-   instructions, records and independent locks. Populate architecture owner
-   register and exact accepted ADR references.
-4. Pin accepted template/SDK/tool revisions and Qortara runtime identity; verify
-   checks against an actual checkout. An MCP evaluator is not a native
-   repository audit.
+   instructions, records and independently applicable product pins. Populate the
+   architecture owner register and exact accepted ADR references.
+4. Record the selected seed revision and any applicable product or tool pins.
+   Verify checks against the actual checkout. Use a qualified Qortara host where
+   applicable; an MCP evaluator is not a native repository audit.
 5. Configure effective GitHub rulesets, real required contexts and
    CODEOWNERS/reviews matching the accepted policy. Replay positive and negative
    scenarios: docs-only, source/security, malformed, stale-head, merge-group and

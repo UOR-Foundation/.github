@@ -1,8 +1,27 @@
 # Governance Framework Changelog
 
 All source-verified changes to the UOR Foundation Governance Framework are
-documented here. The active [Framework v2.2](GOVERNANCE.md) remains the policy
+documented here. The active [Framework v2.3](GOVERNANCE.md) remains the policy
 authority; this history is not a substitute for an accepted owner decision.
+
+## [2.3] — 2026-12-10
+
+### Added
+
+- Common technology-neutral governance alignment across all Foundation
+  repositories, with effective structural checks and tier-aware onboarding.
+- Retirement of legacy universal Template contracts while preserving valid
+  project-owned product requirements and historical evidence.
+
+### Provenance and expected impact
+
+- Owner-directed rollout is recorded in
+  [issue #19](https://github.com/UOR-Foundation/.github/issues/19).
+- Baseline: five of 46 initialized, non-archived repositories have all six core
+  root governance paths. This is a structural observation only.
+- Expected benefit: consistent governance discovery and prevention of structural
+  drift without weakening product verification. Actual enforcement coverage and
+  operational ROI remain unverified until rollout readback.
 
 ## [2.2] — 2026-11-15
 
