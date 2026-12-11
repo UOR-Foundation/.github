@@ -21,7 +21,7 @@ evidence, and successful deployment are separate assertions.
 | Foundation organizational policy | [Governance Framework v2.2](GOVERNANCE.md), [STANDARDS.md](../STANDARDS.md), [SECURITY.md](../SECURITY.md), [TOC process](../toc/README.md); organization owners control amendments                                                                                                                       | Tier rules, minimum files, branch/review expectations, licensing, security and lifecycle                                            | That GitHub's active branch rules and jobs match the prose                                                            |
 | Repository owner decisions       | Accepted root `GOVERNANCE.md`, `SECURITY.md`, architecture register and owner-authenticated decisions/exception records                                                                                                                                                                                   | Additional controls, reviewers, scoped approval, exception and escalation authority                                                 | That anyone named in a file accepted its contents; mere text is not identity verification                             |
 | Qortara governance               | [Qortara repository onboarding](https://github.com/MythologIQ-Labs-LLC/qortara-logic/blob/main/docs/technical/repository-onboarding.md), [host/authority boundary](https://github.com/MythologIQ-Labs-LLC/qortara-logic/blob/main/docs/technical/hosts-and-authority.md) and an explicitly pinned runtime | Mandatory repository documents, architecture routing, applicability/policy assessment, immutable evidence workflows where supported | Host-level prevention, owner approval, actual checkout inspection from a remote read-only evaluator                   |
-| Project/template contract        | [UOR template](https://github.com/UOR-Foundation/template), `uor/template-contract/1`, `template.lock`, `prismpm.lock`, model-specific requirements                                                                                                                                                       | Repeatable initialization and app-specific modeled CI; tested source-to-output contract                                             | That every Foundation repository is a Prism consumer or has adopted the template at its current revision              |
+| Neutral template and product contracts | [UOR template](https://github.com/UOR-Foundation/template), project-owned specifications and applicable SDK/dependency pins | Reusable governance structure and independent product assurance | That a copied file establishes authority or product qualification |
 | Effective technical enforcement  | GitHub rulesets/branch protection, CODEOWNERS, CI job/check identities, trusted build/release controls                                                                                                                                                                                                    | Makes applicable obligations technically unavoidable                                                                                | Product acceptance, authority not represented in platform controls, or valid evidence beyond checks that actually ran |
 | Report and change register       | [Conformance reporting protocol](CONFORMANCE_REPORTING.md), [change impact template](CHANGE_IMPACT_TEMPLATE.md)                                                                                                                                                                                           | Explain expected versus verified current state, exception, historical changes and measured benefit                                  | Authoritative policy, verified Qortara attestation or automatic merge permission                                      |
 
@@ -55,10 +55,12 @@ reviews in its current tier table.
 [UORust's accepted root governance](https://github.com/UOR-Foundation/UORust/blob/main/GOVERNANCE.md)
 additionally requires owner approval and pinned-SDK acceptance. Do not
 generalize either one to all repositories or silently weaken the local policy.
-The Template's historical independent-lock record was superseded for that
-repository by its
-[accepted neutral transition](https://github.com/UOR-Foundation/template/issues/121#issuecomment-7604160205).
-That decision does not waive other repositories' applicable independent locks.
+The [accepted neutral transition](https://github.com/UOR-Foundation/template/issues/121#issuecomment-7604160205)
+and [subsequent owner rollout direction](https://github.com/UOR-Foundation/.github/issues/19#issuecomment-7607017030)
+supersede the legacy universal Template contracts across the Foundation.
+Retire obsolete Template-only policy and lock enforcement coherently; preserve
+historical evidence, independently applicable product specifications and SDK
+or dependency pins. Do not remove valid product checks or bypass protection.
 
 ## Standard control domains
 
@@ -92,8 +94,9 @@ Qortara's qualified local baseline additionally requires meaningful root
 register where applicable. These requirements are **Qortara runtime policy**,
 not evidence that every current repository already passes. Unknown owner answers
 remain `NOT_ESTABLISHED`. Never seed fabricated ledger events, invent security
-contacts, choose a license for the owner or rewrite an independent template lock
-without its owner-controlled process.
+contacts, or choose a license for the owner. Retire obsolete Template locks
+rather than rehashing them to legitimize changes. Preserve independently
+applicable product and dependency integrity controls.
 
 ## Replicating into a new repository
 
@@ -107,7 +110,7 @@ without its owner-controlled process.
    contracts and historical pins remain separate.
 3. Create/verify required files and contribution/security intake. Preview
    Qortara initialization before any authorized host write; preserve existing
-   instructions, records and independent locks. Populate architecture owner
+   instructions, records and independently applicable product pins. Populate architecture owner
    register and exact accepted ADR references.
 4. Record the selected seed revision and any applicable product or tool pins.
    Verify checks against the actual checkout. Use a qualified Qortara host
