@@ -1,7 +1,4 @@
-![UOR Foundation preliminary banner: open systems, research and stewardship; placeholder not approved](readme-banner-PLACEHOLDER.png)
-
-**Artwork status:** Illustrative placeholder, pending UOR Foundation brand
-approval.
+![UOR Foundation Prism of Refraction banner](prism-of-refraction.webp)
 
 # UOR Foundation
 
@@ -12,15 +9,20 @@ approval.
 [Repository map](#repository-map) ·
 [Contributing](#governance-and-participation)
 
-The UOR Foundation stewards the Universal Object Reference (UOR) framework and
-supports related open-source projects.
+Digital information often has different names and descriptions across
+programs. That makes it harder to tell whether two systems are working with
+the same object or whether a technical claim has been checked.
 
-**Why it matters:** Digital information often has different names and
-descriptions across programs. That makes it harder to tell whether two systems
-are working with the same object or whether a technical claim has been checked.
-UOR explores shared rules for identifying and describing digital objects. The
-Foundation keeps its projects, decisions, and contribution paths accessible to
-the public.
+The Universal Object Reference (UOR) framework explores shared rules for
+identifying and describing digital objects. The UOR Foundation stewards that
+framework and its related open-source projects, keeping project decisions and
+contribution paths accessible to the public.
+
+**Choose a starting point:** explore
+[applications](#applications-and-experiences), build with
+[developer libraries](#developer-libraries-and-integration), inspect the
+[core framework](#core-framework-and-standards), or learn how to
+[participate](#governance-and-participation).
 
 The links below are starting points, not claims that every project is released,
 certified, or production-ready. Each repository defines its own current
@@ -35,6 +37,7 @@ capabilities, limitations, and verification evidence.
   - [Core framework and standards](#core-framework-and-standards)
   - [Supporting infrastructure and examples](#supporting-infrastructure-and-examples)
   - [Research and experimental projects](#research-and-experimental-projects)
+  - [Other repositories and upstream forks](#other-repositories-and-upstream-forks)
 - [Governance and participation](#governance-and-participation)
 
 ## Repository map
@@ -63,6 +66,10 @@ status.
   artifacts.
 - [Foundation website](https://github.com/UOR-Foundation/website): source for
   the public Foundation website and its publication workflow.
+- [Q](https://github.com/UOR-Foundation/q): community assistant with a modeled
+  decision kernel and separately tested host.
+- [Prism App Store](https://github.com/UOR-Foundation/prism-app-store): modeled
+  application listing and ordering rules.
 
 ### Modeling and verification
 
@@ -70,6 +77,8 @@ status.
   application artifacts, and verification evidence.
 - [LexLean](https://github.com/UOR-Foundation/lexlean): turns controlled
   technical source into readable documents and Lean-checkable programs.
+- [UOThree](https://github.com/UOR-Foundation/UOThree): translation between
+  Three.js scenes or rules and LexLean models; see its explicit proof limits.
 
 ### Developer libraries and integration
 
@@ -98,8 +107,16 @@ status.
 
 ### Supporting infrastructure and examples
 
-- [Template](https://github.com/UOR-Foundation/template): starter repository and
-  pinned development tooling.
+- [Template](https://github.com/UOR-Foundation/template): technology-neutral
+  repository seed, separate from the producer's own authority and evidence.
+- [Prism Registry](https://github.com/UOR-Foundation/prism-registry):
+  content-addressed application discovery and publication tooling.
+- [Prism Webview](https://github.com/UOR-Foundation/prism-webview): dedicated
+  hosting origin for versioned IDE webview assets.
+- [Prism DevRel](https://github.com/UOR-Foundation/prism-devrel): modeled
+  developer learning resources and coverage of subject models.
+- [Community](https://github.com/UOR-Foundation/community): modeled Foundation
+  community decisions and their operational boundaries.
 - [Calculator Example](https://github.com/UOR-Foundation/calculator-example):
   application-model example and acceptance work.
 - [Kappa Registry](https://github.com/UOR-Foundation/kappa-registry):
@@ -128,6 +145,25 @@ status.
   conjectures must not be presented as proven results.
 - [OOO](https://github.com/UOR-Foundation/ooo): exploratory formal mapping of
   object-oriented ontology into UOR concepts.
+- [Atlas Core](https://github.com/UOR-Foundation/atlas-core): research joining
+  Atlas structures; language-model claims remain unestablished.
+
+### Other repositories and upstream forks
+
+These repositories are part of the organization's public inventory, but their
+roles or upstream ownership differ from the core UOR product map. Their
+presence does not imply a UOR release, dependency or certification.
+
+- [The Foundry](https://github.com/UOR-Foundation/The-Foundry): fork of the
+  PhaseMirror Foundry project; see its own identity and verification scope.
+- [Governance](https://github.com/UOR-Foundation/Governance): fork of the Phase
+  Mirror governance stack, distinct from this Foundation's policy entry point.
+- [PrismZED](https://github.com/UOR-Foundation/PrismZED): fork of the upstream
+  Zed editor; upstream branding and capabilities remain distinct.
+- [Talos](https://github.com/UOR-Foundation/talos): fork of the upstream Talos
+  Linux project.
+- [Containers](https://github.com/UOR-Foundation/containers): empty repository
+  at the inspected snapshot; no implementation is asserted.
 
 [Browse all Foundation repositories](https://github.com/orgs/UOR-Foundation/repositories)
 for additional tooling, research, and project-specific sources.
@@ -135,8 +171,10 @@ for additional tooling, research, and project-specific sources.
 ## Governance and participation
 
 **Your first contribution:** choose a project above, read its README and current
-limitations, then review its open issues and contribution rules. For an
-organization-wide policy change, start with the documents below.
+limitations, then review its open issues and contribution rules. A successful
+first pass identifies one relevant project, its documented first-use path,
+and the evidence or limitations governing that path. For an organization-wide
+policy change, start with the documents below.
 
 Foundation policies and contributor instructions are maintained in the linked
 documents.

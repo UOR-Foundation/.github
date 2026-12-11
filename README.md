@@ -1,7 +1,4 @@
-![UOR Foundation provisional banner: open systems and research; illustrative only](profile/readme-banner-PLACEHOLDER.png)
-
-**Artwork status:** Illustrative placeholder, pending UOR Foundation brand
-approval.
+![UOR Foundation Prism of Refraction banner](profile/prism-of-refraction.webp)
 
 # UOR Foundation - Start Here
 
@@ -11,18 +8,19 @@ approval.
 
 [Projects](profile/README.md) · [Participate](#how-to-participate)
 
-This is the main entry point for the UOR Foundation on GitHub.
+Open-source contributors need to know which projects to use, who makes
+decisions, and what evidence supports technical claims. Common rules make
+those responsibilities easier to understand across the UOR ecosystem.
 
-If you contribute in open-source ecosystems, this should feel familiar: clear
-governance, clear lifecycle, clear ways to contribute.
-
-**Why the Foundation exists:** Common rules make it easier to understand which
-software projects share the UOR model, who maintains them, and what evidence
-supports their claims. This repository publishes the governance, contribution,
-and lifecycle rules that keep those decisions visible.
+This repository is the Foundation's GitHub entry point for governance,
+contribution, standards and project lifecycle information. It is not the
+framework's implementation or a release of a technical product.
 
 **Start here:** choose a [technical project](profile/README.md#repository-map)
-for code, or read [How to Participate](#how-to-participate) to contribute.
+for code, or read [How to Participate](#how-to-participate) to contribute. If
+you maintain a repository, start with the
+[active governance framework](governance/GOVERNANCE.md) and
+[repository standards](STANDARDS.md).
 
 ## Contents
 
@@ -31,6 +29,7 @@ for code, or read [How to Participate](#how-to-participate) to contribute.
 - [Folder Structure](#folder-structure)
 - [How to Participate](#how-to-participate)
 - [Fast Path](#fast-path)
+- [Organization-wide Governance Reporting](#organization-wide-governance-reporting)
 - [Need to Go To](#need-to-go-to)
 - [Foundation Links](#foundation-links)
 
@@ -71,6 +70,10 @@ lifecycle review, standards, and contributor support.
 2. Check [toc/README.md](./toc/README.md) for project stage and progression.
 3. Start a contribution or open a project discussion in
    [Discussions](https://github.com/orgs/UOR-Foundation/discussions).
+
+You have completed this first pass when you can name the repository you want
+to contribute to, identify its current project status and find the rules for
+submitting a change. No software installation is needed for this reading path.
 
 ## Organization-wide Governance Reporting
 
