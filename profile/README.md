@@ -160,8 +160,6 @@ does not imply a UOR release, dependency or certification.
   Mirror governance stack, distinct from this Foundation's policy entry point.
 - [PrismZED](https://github.com/UOR-Foundation/PrismZED): fork of the upstream
   Zed editor; upstream branding and capabilities remain distinct.
-- [Talos](https://github.com/UOR-Foundation/talos): fork of the upstream Talos
-  Linux project.
 - [Containers](https://github.com/UOR-Foundation/containers): empty repository
   at the inspected snapshot; no implementation is asserted.
 
