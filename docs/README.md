@@ -17,3 +17,5 @@ appointment is implied.
 - [Governance tooling](../governance/tools/README.md): read-only provider
   proposals and qualification.
 - [Verification](../VERIFICATION.md): existing repository checks.
+- [When a push is blocked for a secret](secret-push-protection.md): what
+  contributors do when push protection stops a push.
