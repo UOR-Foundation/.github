@@ -17,6 +17,9 @@ Related docs: [README.md](./README.md) ·
 Include: description of the vulnerability, affected repository and version,
 steps to reproduce, and any potential impact.
 
+If a push was blocked for a secret, or a secret was committed, see
+[When a push is blocked for a secret](docs/secret-push-protection.md).
+
 ## Response Timelines
 
 | Severity | Acknowledge | Triage   | Patch Released         | Public Disclosure     |
