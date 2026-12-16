@@ -156,8 +156,6 @@ does not imply a UOR release, dependency or certification.
 
 - [The Foundry](https://github.com/UOR-Foundation/The-Foundry): fork of the
   PhaseMirror Foundry project; see its own identity and verification scope.
-- [Governance](https://github.com/UOR-Foundation/Governance): fork of the Phase
-  Mirror governance stack, distinct from this Foundation's policy entry point.
 - [PrismZED](https://github.com/UOR-Foundation/PrismZED): fork of the upstream
   Zed editor; upstream branding and capabilities remain distinct.
 - [Containers](https://github.com/UOR-Foundation/containers): empty repository
