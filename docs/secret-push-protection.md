@@ -82,7 +82,8 @@ only you held needs no report once you have removed it.
 
 ## 5. When bypassing the block is acceptable
 
-GitHub lets you bypass the block by choosing a reason. Bypass only for these:
+GitHub lets you bypass the block by choosing a reason, or asks you to request a
+bypass instead. Bypass, or request one, only for these:
 
 - **It's a false positive:** the text is not a credential.
 - **It's used in tests:** a made-up value that grants no access to anything.
@@ -91,6 +92,7 @@ Never bypass for a real secret, and never choose "I'll fix it later". Remove the
 secret as in step 2 instead. Every bypass is recorded and opens a secret
 scanning alert that maintainers review.
 
-If bypass requests need approval in this organization, the people who can
-approve them are: **[placeholder: approvers to be named by an organization
-owner]**.
+Only organization owners approve push protection bypasses in this organization.
+When GitHub asks you to request a bypass, choose one of the reasons above and
+explain it. An owner approves or denies the request, and a request that nobody
+reviews expires after 7 days.
