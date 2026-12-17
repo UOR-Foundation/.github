@@ -9,10 +9,11 @@ to the archive organization and which leave as separate projects.
 The core set is decided (D4), and Alex Flom answered the phase 2 questions on
 2026-12-17
 ([his comment on RHA-temp#3](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7820367741)),
-recorded in D8 to D15. Some of those answers settle a gate only in principle and
-name work still to do; each entry says what is left. A row here becomes a
-decision only when its owner has answered. Lifecycle moves still follow the
-[TOC process](README.md): archiving a project takes a TOC simple majority.
+recorded in D8 to D15. D16 names a default owner. Some of those answers settle a
+gate only in principle and name work still to do; each entry says what is left.
+A row here becomes a decision only when its owner has answered. Lifecycle moves
+still follow the [TOC process](README.md): archiving a project takes a TOC
+simple majority.
 
 ## How to read this log
 
@@ -255,18 +256,41 @@ changing an entry's status, never by deleting history.
 - **Source:**
   [Alex Flom, answer to question 8](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7820367741).
 
+### D16. Alex Flom is the default owner
+
+- **Status:** Decided. Each repository's current maintainers can still name
+  another owner, as D14 asks them to attest.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-17.
+- **Decision:** where no owner has been named, Alex Flom (`afflom`) is the
+  owner. This covers:
+  - the separate projects `foundry`, `foundry-web`, `uor-foundry` and `q`, until
+    their maintainers attest an owner and destination (D14). Ilya stays the
+    review contact for `q`.
+  - every core repository without a named owner. Today that is all of them
+    except `uor-r4`, which Casey (`Casey-allard`) owns (D5).
+- **Reasons:** a repository with no owner has no one to answer its open
+  questions or to approve its fold, so the lifecycle work stalls. A named
+  default keeps that work moving while the maintainers confirm owners. Alex is
+  already the declared code owner in 17 public repositories
+  ([MAINTAINERS.md](../MAINTAINERS.md)).
+- **Changing it:** when a repository's maintainers name a different owner, that
+  answer is recorded here as a new entry and replaces this default for that
+  repository.
+- **Source:** Kevin's answer in the RHA working channel on 2026-12-17.
+
 ## Open
 
-| Gate           | What is still needed                                                                                                  | Owner                                  |
-| -------------- | --------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
-| G2 vote        | The `.github` disposition issue, the recorded voting roster and the TOC vote, before any repository is archived (D15) | TOC                                    |
-| G3             | The live Console's upstream source, model κ and deployment lineage (D9)                                               | Alex Flom                              |
-| G5             | The split of The-Foundry's proofs into foundational mathematics and LexLean tooling, with each group's consumer (D11) | Alex Flom                              |
-| G6             | Each private repository owner's review of content and history for public release (D12)                                | Each repository's owner                |
-| G7             | Each separate project's owner and destination, attested by its maintainers (D14)                                      | Each project's maintainers; Ilya for q |
-| compression    | A measured Prism consumer to settle its packaging (D13)                                                               | Alex Flom                              |
-| kappa-registry | The registry successor showing the same OCI and reconciliation behavior (D13)                                         | prism-registry maintainers             |
-| marketing-kit  | The list of cleared assets (D13)                                                                                      | Alex Flom                              |
-| atlas-core     | A licence and a re-run of the 167-theorem check before the Atlas model moves to `lexlean`                             | atlas-core maintainers                 |
+| Gate           | What is still needed                                                                                                      | Owner                                  |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| G2 vote        | The `.github` disposition issue, the recorded voting roster and the TOC vote, before any repository is archived (D15)     | TOC                                    |
+| G3             | The live Console's upstream source, model κ and deployment lineage (D9)                                                   | Alex Flom                              |
+| G5             | The split of The-Foundry's proofs into foundational mathematics and LexLean tooling, with each group's consumer (D11)     | Alex Flom                              |
+| G6             | Each private repository owner's review of content and history for public release (D12)                                    | Each repository's owner                |
+| G7             | Each separate project's owner and destination, attested by its maintainers (D14). Alex Flom is the owner until then (D16) | Each project's maintainers; Ilya for q |
+| compression    | A measured Prism consumer to settle its packaging (D13)                                                                   | Alex Flom                              |
+| kappa-registry | The registry successor showing the same OCI and reconciliation behavior (D13)                                             | prism-registry maintainers             |
+| marketing-kit  | The list of cleared assets (D13)                                                                                          | Alex Flom                              |
+| atlas-core     | A licence and a re-run of the 167-theorem check before the Atlas model moves to `lexlean`                                 | atlas-core maintainers                 |
 
 The questions behind each gate, and the answers, are on RHA-temp#3.
