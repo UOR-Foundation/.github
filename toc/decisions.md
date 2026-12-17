@@ -6,8 +6,9 @@ organization consolidation planned in
 which repositories stay as core repositories, which fold into them, which move
 to the archive organization and which leave as separate projects.
 
-The plan and its seven-phase roadmap are proposals. A row here becomes a
-decision only when its owner has answered. Lifecycle moves still follow the
+The core set is decided (D4). The rest of the plan and its seven-phase roadmap
+are proposals until their owners answer, and a row here becomes a decision only
+when its owner has answered. Lifecycle moves still follow the
 [TOC process](README.md): archiving a project takes a TOC simple majority.
 
 ## How to read this log
@@ -64,45 +65,68 @@ changing an entry's status, never by deleting history.
   [docs/secret-push-protection.md](../docs/secret-push-protection.md).
 - **Source:** RHA-temp#3, roadmap comment, phase 1.
 
-## Proposed
+### D4. The 13 core repositories and the folds into them (G2)
 
-### P1. uor-r4 stays as a core repository (G5)
+- **Status:** Decided by the organization owner. The TOC vote that the
+  [lifecycle process](README.md) requires is still to be recorded before any
+  repository is archived.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-17.
+- **Decision:** the organization keeps 13 core repositories, and every other
+  active repository folds into one of them, moves to the archive organization or
+  leaves as a separate project, as the plan comment on RHA-temp#3 lists. The
+  core repositories are `.github`, `website`, `community`, `template`,
+  `uor-framework`, `uor-r4`, `prism`, `lexlean`, `prismpm`, `UORust` (to be
+  renamed `lifters`), `mcp`, `prism-registry` and a new `prism-console`.
+- **Reasons:** too many repositories dilute what the Foundation ships. A person
+  or an agent starting at the organization profile should be able to follow the
+  layers to each answer, which a small set of complete repositories allows.
+- **Source:** Kevin's answer in the RHA working channel on 2026-12-17, recorded
+  in RHA-temp#3.
 
-- **Status:** Proposed by Kevin Knapp on 2026-12-17; waiting for Alex Flom's
-  confirmation (question 4 on RHA-temp#3) and the TOC vote on the core set (G2).
-- **Owner of the repository:** Casey (`Casey-allard`).
-- **Position:** `uor-r4` is the 13th core repository. It is the geometric
-  language-model research line and builds on `uor-framework`, `uor-addr` and
-  `uor-matmul`. Its active work has run in `Casey-allard/R4` since 2026-12-08,
-  which is to merge back into `uor-r4`.
+### D5. uor-r4 stays as a core repository (G5, part)
+
+- **Status:** Decided.
+- **Owner:** Kevin Knapp (organization owner). Repository owner: Casey
+  (`Casey-allard`).
+- **Date:** 2026-12-17.
+- **Decision:** `uor-r4` is the 13th core repository. Its active work in
+  `Casey-allard/R4` since 2026-12-08 is to merge back into `uor-r4`.
+- **Reasons:** it is the geometric language-model research line and builds on
+  `uor-framework`, `uor-addr` and `uor-matmul`.
 - **Still to settle:** which layer its README names: beside the meta-theory as
   research, or with the app bundles.
+- **Source:** RHA-temp#3, and Kevin's answers in the RHA working channel.
 
-### P2. f1 folds into uor-framework (G5)
+### D6. f1 folds into uor-framework (G5, part)
 
-- **Status:** Proposed by Kevin Knapp on 2026-12-17; waiting for Alex Flom's
-  confirmation (question 4 on RHA-temp#3).
-- **Position:** `f1` folds into `uor-framework` as research in the meta-theory
+- **Status:** Decided.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-17.
+- **Decision:** `f1` folds into `uor-framework` as research in the meta-theory
   layer.
 - **Reasons:** f1 is Lean research that already extends `uor-framework`'s own
   Lean library: it requires `uor` at v0.5.2 and lives under the `UOR.Bridge`
   namespace.
+- **Source:** RHA-temp#3, and Kevin's answers in the RHA working channel.
 
-### P3. Layer structure and published app bundles
+### D7. Layer structure and published app bundles
 
-- **Status:** Proposed by Kevin Knapp on 2026-12-16; part of the core set the
-  TOC votes on (G2).
-- **Position:** the organization is organized in four layers, meta-theory,
+- **Status:** Decided.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-16, confirmed 2026-12-17 with the core set.
+- **Decision:** the organization is organized in four layers, meta-theory,
   framework, packaged components and app bundles, with a Foundation layer for
   the organization's own repositories. The published app bundles are the uor
   kernels and the Prism Console (Prism utilities). Anything else is a separate
   project. `lexlean` is operational code, not theory.
+- **Source:** RHA-temp#3, plan comment.
 
 ## Open
 
 | Gate                     | Question                                                                                        | Owner                |
 | ------------------------ | ----------------------------------------------------------------------------------------------- | -------------------- |
-| G2                       | The core repositories (13 with uor-r4), the archive list and the separate projects              | TOC, after Alex      |
+| G2 vote                  | The TOC vote on the archive list, needed before any repository is archived                      | TOC                  |
 | G3                       | Where the Prism Console's source comes from                                                     | Alex Flom            |
 | G4                       | How the uor kernels are built and which repository packages them                                | Alex Flom            |
 | G5                       | Where The-Foundry's Lean proofs go: `lexlean`, or `uor-framework` beside f1                     | Alex Flom            |
