@@ -19,3 +19,5 @@ appointment is implied.
 - [Verification](../VERIFICATION.md): existing repository checks.
 - [When a push is blocked for a secret](secret-push-protection.md): what
   contributors do when push protection stops a push.
+- [Repository fold runbook](fold-runbook.md): moving one repository into another
+  with its history, and the read-only checks for each step.
