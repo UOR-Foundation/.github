@@ -9,7 +9,8 @@ to the archive organization and which leave as separate projects.
 The core set is decided (D4), and Alex Flom answered the phase 2 questions on
 2026-12-17
 ([his comment on RHA-temp#3](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7820367741)),
-recorded in D8 to D15. D16 names a default owner. Some of those answers settle a
+recorded in D8 to D15. D16 names a default owner. D17 records how the archive
+vote is counted and when a repository can move. Some of those answers settle a
 gate only in principle and name work still to do; each entry says what is left.
 A row here becomes a decision only when its owner has answered. Lifecycle moves
 still follow the [TOC process](README.md): archiving a project takes a TOC
@@ -246,7 +247,8 @@ changing an entry's status, never by deleting history.
 
 ### D15. Where and how the TOC votes
 
-- **Status:** Decided. The roster is still to be recorded.
+- **Status:** Decided. The roster is still to be recorded. Who votes and how the
+  vote is counted are in D17.
 - **Owner:** Alex Flom.
 - **Date:** 2026-12-17.
 - **Decision:** "Use a Foundation `.github` issue for the disposition and vote,
@@ -279,18 +281,52 @@ changing an entry's status, never by deleting history.
   repository.
 - **Source:** Kevin's answer in the RHA working channel on 2026-12-17.
 
+### D17. Who votes on archiving, how it is counted and when a repository moves
+
+- **Status:** Decided. The roster, the Board's appointment resolution and the
+  chair's confirmed written-vote procedure are still to be recorded.
+- **Owner:** Alex Flom.
+- **Date:** 2026-12-18.
+- **Decision:** Alex: "the voters are the currently appointed TOC members." Each
+  archive disposition needs a simple majority, counted under
+  [bylaws](../governance/The_UOR_Foundation_Bylaws.pdf) §6.5: "unless the
+  Board’s appointment resolution says otherwise, a majority of the full
+  committee makes quorum and more than half of the members present at that
+  quorate meeting must vote yes." The TOC chair confirms "the authorized
+  written-vote procedure before starting the 24-hour GitHub ballot." The draft
+  ballot "can circulate for maintainer feedback now, with the published 30-day
+  archival notice target accounted for before any move."
+- **What this means for the ballot:**
+  - The roster and the appointment resolution come from the Board secretary or
+    the TOC chair, because the published Foundation records don't show the
+    current appointments.
+  - The ballot opens only after the chair confirms the procedure. It closes 24
+    hours after it opens and can be extended once, to no more than 48 hours.
+  - A repository without quorum and a majority by the close stays in the main
+    organization.
+  - No repository moves until 30 days after its maintainers were given notice
+    ([TOC process](README.md), archival response window), even if the vote
+    passes sooner.
+- **Reasons:** the bylaws set quorum and majority for committee meetings but
+  don't spell out how a committee votes in writing, and the TOC process gives
+  maintainers 30 days' notice before archiving.
+- **Source:**
+  [Alex Flom, Dec 18](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7841763484).
+  The 24-hour ballot and its 48-hour limit are Kevin Knapp's timeline from the
+  RHA working channel on 2026-12-17.
+
 ## Open
 
-| Gate           | What is still needed                                                                                                      | Owner                                  |
-| -------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
-| G2 vote        | The `.github` disposition issue, the recorded voting roster and the TOC vote, before any repository is archived (D15)     | TOC                                    |
-| G3             | The live Console's upstream source, model κ and deployment lineage (D9)                                                   | Alex Flom                              |
-| G5             | The split of The-Foundry's proofs into foundational mathematics and LexLean tooling, with each group's consumer (D11)     | Alex Flom                              |
-| G6             | Each private repository owner's review of content and history for public release (D12)                                    | Each repository's owner                |
-| G7             | Each separate project's owner and destination, attested by its maintainers (D14). Alex Flom is the owner until then (D16) | Each project's maintainers; Ilya for q |
-| compression    | A measured Prism consumer to settle its packaging (D13)                                                                   | Alex Flom                              |
-| kappa-registry | The registry successor showing the same OCI and reconciliation behavior (D13)                                             | prism-registry maintainers             |
-| marketing-kit  | The list of cleared assets (D13)                                                                                          | Alex Flom                              |
-| atlas-core     | A licence and a re-run of the 167-theorem check before the Atlas model moves to `lexlean`                                 | atlas-core maintainers                 |
+| Gate           | What is still needed                                                                                                                                                                                          | Owner                                  |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| G2 vote        | The roster and appointment resolution, the chair's confirmed written-vote procedure, the `.github` disposition issue and the TOC vote, then 30 days' maintainer notice before any repository moves (D15, D17) | Board secretary or TOC chair; TOC      |
+| G3             | The live Console's upstream source, model κ and deployment lineage (D9)                                                                                                                                       | Alex Flom                              |
+| G5             | The split of The-Foundry's proofs into foundational mathematics and LexLean tooling, with each group's consumer (D11)                                                                                         | Alex Flom                              |
+| G6             | Each private repository owner's review of content and history for public release (D12)                                                                                                                        | Each repository's owner                |
+| G7             | Each separate project's owner and destination, attested by its maintainers (D14). Alex Flom is the owner until then (D16)                                                                                     | Each project's maintainers; Ilya for q |
+| compression    | A measured Prism consumer to settle its packaging (D13)                                                                                                                                                       | Alex Flom                              |
+| kappa-registry | The registry successor showing the same OCI and reconciliation behavior (D13)                                                                                                                                 | prism-registry maintainers             |
+| marketing-kit  | The list of cleared assets (D13)                                                                                                                                                                              | Alex Flom                              |
+| atlas-core     | A licence and a re-run of the 167-theorem check before the Atlas model moves to `lexlean`                                                                                                                     | atlas-core maintainers                 |
 
 The questions behind each gate, and the answers, are on RHA-temp#3.
