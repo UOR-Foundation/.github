@@ -33,13 +33,13 @@ It applies to:
 | Issue             | A tracked task, bug, or proposal.              |
 | Pull Request (PR) | A proposed change to merge.                    |
 | Maintainer        | A person responsible for a repository.         |
-| Owner             | A foundation admin with final authority.       |
+| Owner             | The accepted Foundation decision authority.    |
 | Tier              | A repository class that sets minimum controls. |
 
 ## 3. Guiding Principles
 
 - **Open by default** - decisions and process are visible.
-- **Clear ownership** - every repo has maintainers.
+- **Clear ownership** - every repo records named or pending maintainers.
 - **Pull request before merge** - no direct pushes to protected branches;
   required checks gate every merge.
 - **Bias for action** - small PRs, fast feedback, practical decisions.
@@ -52,9 +52,32 @@ It applies to:
 | --------------------- | ------------------------------------------- |
 | Organization Owner    | Final governance decisions and escalations  |
 | Repository Maintainer | Day-to-day repo health, review, and release |
-| Contributor           | Proposes and ships improvements through PRs |
+| Contributor           | Accepted changes and project improvements   |
 
-### 4.2 Escalation
+- **Owner:** Accepted Foundation decision authority, not GitHub admin alone.
+- **Maintainer:** An Owner-appointed GitHub account with defined scope.
+- **Contributor:** Accepted substantive work, ordinarily a merged PR.
+- **Participant:** Submitted work without recorded acceptance.
+- Other accepted work needs attributable evidence of acceptance.
+- Admin access and CODEOWNERS do not appoint a Maintainer.
+- Discord roles require verified GitHub-to-Discord account pairing.
+- Do not publish private Discord IDs or mappings in public files.
+- Do not assign human roles to unverified bot or shared accounts.
+
+### 4.2 Appointments and evidence
+
+- Active repositories need a root `MAINTAINERS.md` directory.
+- Record Owner authority, Maintainer handles and scope, and Contributors.
+- Cite acceptance evidence for each appointment and contribution.
+- Use `NOT_ESTABLISHED` for unresolved roles or authority.
+- Do not infer appointments from broad legacy GitHub permissions.
+- Owner acceptance is required for role authority and scope changes.
+- The directory records evidence; it does not grant platform permissions.
+- Use qualified PRs without weakening existing CI and security gates.
+- Keep private repository details in authorized private records.
+- Apply stricter accepted repository-specific policy where applicable.
+
+### 4.3 Escalation
 
 | Situation              | Path                                             |
 | ---------------------- | ------------------------------------------------ |
@@ -71,6 +94,24 @@ It applies to:
 | Tier 3 | Docs, websites, and presentation repos | Basic review and CI            |
 | Tier 4 | Early experiments                      | Clear status and basic hygiene |
 
+### 5.1 Tier 0 Foundation safety baseline
+
+Tier 0 is a common governance floor, not a repository class.
+
+- Protect every repository's default branch against deletion.
+- Prevent non-fast-forward updates and force pushes.
+- Prefer organization-level rulesets where the plan permits them.
+- Verify equivalent repository-level controls otherwise.
+- Preserve the separate Tier 1-3 PR and CI requirements.
+- Preserve the existing Tier 4 PR recommendation.
+- Do not mandate shared CI job names or universal bootstrap.
+- Preserve archived repository history without new writes.
+- Require owner acceptance and live ruleset readback.
+- Confirm negative controls before claiming enforcement.
+
+- Candidate: [Tier 0 ruleset](rulesets/README.md).
+- The candidate remains disabled until separately authorized.
+
 ## 6. Repository Standards
 
 ### 6.1 Required Files
@@ -83,7 +124,12 @@ It applies to:
 | `CODE_OF_CONDUCT.md` |  Req   |  Req   |  Rec   |  Opt   |
 | `SECURITY.md`        |  Req   |  Req   |  Opt   |  Opt   |
 | `.github/CODEOWNERS` |  Req   |  Req   |  Opt   |  Opt   |
+| `MAINTAINERS.md`     |  Req   |  Req   |  Req   |  Req   |
 | CI workflow          |  Req   |  Req   |  Rec   |  Opt   |
+
+- `MAINTAINERS.md` applies to active and maintenance-stage repositories.
+- Archived repositories are exempt without accepted restoration.
+- File presence alone does not prove an accepted maintainer appointment.
 
 ### 6.2 Branch Protection Rules
 
