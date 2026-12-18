@@ -10,11 +10,12 @@ The core set is decided (D4), and Alex Flom answered the phase 2 questions on
 2026-12-17
 ([his comment on RHA-temp#3](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7820367741)),
 recorded in D8 to D15. D16 names a default owner. D17 records how the archive
-vote is counted and when a repository can move. Some of those answers settle a
-gate only in principle and name work still to do; each entry says what is left.
-A row here becomes a decision only when its owner has answered. Lifecycle moves
-still follow the [TOC process](README.md): archiving a project takes a TOC
-simple majority.
+vote is counted and when a repository can move. D18 sets D17's vote and notice
+aside: the archive moves now on the organization owner's authority. Some of
+those answers settle a gate only in principle and name work still to do; each
+entry says what is left. A row here becomes a decision only when its owner has
+answered. Lifecycle moves still follow the [TOC process](README.md): archiving a
+project takes a TOC simple majority.
 
 ## How to read this log
 
@@ -315,18 +316,49 @@ changing an entry's status, never by deleting history.
   The 24-hour ballot and its 48-hour limit are Kevin Knapp's timeline from the
   RHA working channel on 2026-12-17.
 
+### D18. The archive moves now on the organization owner's authority
+
+- **Status:** Decided. It replaces D17's vote and 30-day notice for the archive
+  transfers. D17 stays in the log as the record of what was asked.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-18.
+- **Decision:** the repositories on the archive list move to
+  `The-UOR-Foundation-Archive` now, in waves, without a TOC ballot and without
+  the 30-day maintainer notice. Kevin runs each transfer as owner of both
+  organizations.
+- **Reasons:**
+  - Kevin reports that the Board is not active and that no TOC chair is acting,
+    so the roster, the appointment resolution and the written-vote procedure
+    that D17 needs can't be produced.
+  - Kevin reports that Alex Flom approved proceeding, in a conversation outside
+    this repository. That approval is Kevin's report, not a quote, and Alex can
+    confirm or correct it on RHA-temp#3.
+  - A transfer keeps a repository's history, issues, pull requests and releases,
+    redirects its web and git URLs, and can be reversed by transferring it back.
+    Nothing is deleted.
+- **What still holds:**
+  - Folds into the core repositories go first. A fold source moves only after
+    its fold pull request has merged (wave 2).
+  - Repositories that need prep move only after that prep: The-Foundry's split
+    (D11), the atlas-core licence, mnist, prism-app-store and prism-webview
+    (wave 3).
+  - Private repositories stay private until their owner's review (D12).
+  - Each move is checked before and after, and what it breaks (Pages sites,
+    custom domains, publishing tokens, inbound links) is fixed as the repository
+    moves.
+- **Source:** Kevin's answers in the RHA working channel on 2026-12-18.
+
 ## Open
 
-| Gate           | What is still needed                                                                                                                                                                                          | Owner                                  |
-| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
-| G2 vote        | The roster and appointment resolution, the chair's confirmed written-vote procedure, the `.github` disposition issue and the TOC vote, then 30 days' maintainer notice before any repository moves (D15, D17) | Board secretary or TOC chair; TOC      |
-| G3             | The live Console's upstream source, model κ and deployment lineage (D9)                                                                                                                                       | Alex Flom                              |
-| G5             | The split of The-Foundry's proofs into foundational mathematics and LexLean tooling, with each group's consumer (D11)                                                                                         | Alex Flom                              |
-| G6             | Each private repository owner's review of content and history for public release (D12)                                                                                                                        | Each repository's owner                |
-| G7             | Each separate project's owner and destination, attested by its maintainers (D14). Alex Flom is the owner until then (D16)                                                                                     | Each project's maintainers; Ilya for q |
-| compression    | A measured Prism consumer to settle its packaging (D13)                                                                                                                                                       | Alex Flom                              |
-| kappa-registry | The registry successor showing the same OCI and reconciliation behavior (D13)                                                                                                                                 | prism-registry maintainers             |
-| marketing-kit  | The list of cleared assets (D13)                                                                                                                                                                              | Alex Flom                              |
-| atlas-core     | A licence and a re-run of the 167-theorem check before the Atlas model moves to `lexlean`                                                                                                                     | atlas-core maintainers                 |
+| Gate           | What is still needed                                                                                                      | Owner                                  |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| G3             | The live Console's upstream source, model κ and deployment lineage (D9)                                                   | Alex Flom                              |
+| G5             | The split of The-Foundry's proofs into foundational mathematics and LexLean tooling, with each group's consumer (D11)     | Alex Flom                              |
+| G6             | Each private repository owner's review of content and history for public release (D12)                                    | Each repository's owner                |
+| G7             | Each separate project's owner and destination, attested by its maintainers (D14). Alex Flom is the owner until then (D16) | Each project's maintainers; Ilya for q |
+| compression    | A measured Prism consumer to settle its packaging (D13)                                                                   | Alex Flom                              |
+| kappa-registry | The registry successor showing the same OCI and reconciliation behavior (D13)                                             | prism-registry maintainers             |
+| marketing-kit  | The list of cleared assets (D13)                                                                                          | Alex Flom                              |
+| atlas-core     | A licence and a re-run of the 167-theorem check before the Atlas model moves to `lexlean`                                 | atlas-core maintainers                 |
 
 The questions behind each gate, and the answers, are on RHA-temp#3.
