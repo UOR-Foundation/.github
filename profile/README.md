@@ -56,14 +56,9 @@ status.
 - [UOR Foundry](https://github.com/UOR-Foundation/uor-foundry): modeled
   organization-management platform; full application acceptance is not complete.
 - [UORust](https://github.com/UOR-Foundation/UORust): builds source-linked
-  descriptions of Rust projects and records unsupported cases.
-- [UOR Comms](https://github.com/UOR-Foundation/uor-comms): experimental peer
-  messaging; not a production-ready encrypted messenger.
-- [Holo Search](https://github.com/UOR-Foundation/holo-search): browser-facing
-  discovery and verification of addressable Prism applications.
-- [prism-code](https://github.com/UOR-Foundation/prism-code): experimental
-  dataflow-policy application; its modeled scope exceeds accepted CLI and site
-  artifacts.
+  descriptions of Rust projects and records unsupported cases; it now also holds
+  the Python, C, JavaScript and Three.js lifters (UOPython, UORC, UORJ,
+  UOThree).
 - [Foundation website](https://github.com/UOR-Foundation/website): source for
   the public Foundation website and its publication workflow.
 - [Q](https://github.com/UOR-Foundation/q): community assistant with a modeled
@@ -74,30 +69,25 @@ status.
 ### Modeling and verification
 
 - [PrismPM](https://github.com/UOR-Foundation/prismpm): model-driven builds,
-  application artifacts, and verification evidence.
+  application artifacts, and verification evidence, including the calculator
+  example, the dataflow-policy app from prism-code and the Prism DevRel learning
+  material.
 - [LexLean](https://github.com/UOR-Foundation/lexlean): turns controlled
   technical source into readable documents and Lean-checkable programs.
-- [UOThree](https://github.com/UOR-Foundation/UOThree): translation between
-  Three.js scenes or rules and LexLean models; see its explicit proof limits.
 
 ### Developer libraries and integration
 
 - [Prism](https://github.com/UOR-Foundation/prism): Rust toolkit exposing
-  supported UOR building blocks through one developer interface.
-- [UOR-ADDR](https://github.com/UOR-Foundation/uor-addr): content-based
-  identifiers for supported data formats.
-- [UOR JCS NFC](https://github.com/UOR-Foundation/uor-jcs-nfc): draft JSON
-  canonicalization and digest profile; registry acceptance is not established.
-- [UOR-MATMUL](https://github.com/UOR-Foundation/uor-matmul): matrix
-  multiplication library and its exactness/conformance evidence.
-- [MCP](https://github.com/UOR-Foundation/mcp) and
-  [LexLean MCP](https://github.com/UOR-Foundation/lexlean-mcp): modeled protocol
-  core and LexLean tool interface; consult each project's conformance status.
+  supported UOR building blocks through one developer interface, with UOR-ADDR
+  content addressing and UOR-MATMUL matrix multiplication as workspace crates.
+- [MCP](https://github.com/UOR-Foundation/mcp): modeled protocol core and the
+  LexLean MCP server built on it; consult its conformance status.
 
 ### Core framework and standards
 
 - [UOR Framework](https://github.com/UOR-Foundation/uor-framework): shared
-  vocabulary, generated interfaces, and framework-level checks.
+  vocabulary, generated interfaces, and framework-level checks, plus the UOR JCS
+  NFC canonicalization profile, the OOO manuscript and the F1 research line.
 - [UOR Conformance](https://github.com/UOR-Foundation/uor-conformance):
   standards-program scaffold for conformance profiles and test vectors.
 - [UOR-VV](https://github.com/UOR-Foundation/uor-vv): standards-program scaffold
@@ -110,24 +100,17 @@ status.
 - [Template](https://github.com/UOR-Foundation/template): technology-neutral
   repository seed, separate from the producer's own authority and evidence.
 - [Prism Registry](https://github.com/UOR-Foundation/prism-registry):
-  content-addressed application discovery and publication tooling.
+  content-addressed application discovery and publication tooling, including
+  Holo Search.
 - [Prism Webview](https://github.com/UOR-Foundation/prism-webview): dedicated
   hosting origin for versioned IDE webview assets.
-- [Prism DevRel](https://github.com/UOR-Foundation/prism-devrel): modeled
-  developer learning resources and coverage of subject models.
 - [Community](https://github.com/UOR-Foundation/community): modeled Foundation
-  community decisions and their operational boundaries.
-- [Calculator Example](https://github.com/UOR-Foundation/calculator-example):
-  application-model example and acceptance work.
+  community decisions and their operational boundaries, including the
+  GrimoireLab Discord ingestion.
 - [Kappa Registry](https://github.com/UOR-Foundation/kappa-registry):
   content-addressed multiprotocol registry implementation.
-- [Kappa Distribution](https://github.com/UOR-Foundation/kappa-distribution):
-  prospective distribution component; its repository is currently a scaffold.
 - [Foundry Web](https://github.com/UOR-Foundation/foundry-web): portal
   publication repository, distinct from the UOR Foundry application source.
-- [GrimoireLab Discord](https://github.com/UOR-Foundation/grimoirelab-discord):
-  modeled Discord ingestion contribution intended for upstream CHAOSS tools;
-  verify acceptance with that upstream project.
 
 ### Research and experimental projects
 
@@ -137,14 +120,6 @@ status.
   research and implementation work.
 - [MNIST](https://github.com/UOR-Foundation/mnist): modeled machine-learning
   example and research work.
-- [Nest UOR](https://github.com/UOR-Foundation/nest-uor): ruleset-tagged
-  addressing experiment for the Nanda Town DataFacts layer.
-- [Malachite USDC](https://github.com/UOR-Foundation/malachite-usdc):
-  experimental consensus and content-reference network benchmarks.
-- [F1](https://github.com/UOR-Foundation/f1): mathematical research program; its
-  conjectures must not be presented as proven results.
-- [OOO](https://github.com/UOR-Foundation/ooo): exploratory formal mapping of
-  object-oriented ontology into UOR concepts.
 - [Atlas Core](https://github.com/UOR-Foundation/atlas-core): research joining
   Atlas structures; language-model claims remain unestablished.
 
@@ -156,10 +131,12 @@ does not imply a UOR release, dependency or certification.
 
 - [The Foundry](https://github.com/UOR-Foundation/The-Foundry): fork of the
   PhaseMirror Foundry project; see its own identity and verification scope.
-- [PrismZED](https://github.com/UOR-Foundation/PrismZED): fork of the upstream
-  Zed editor; upstream branding and capabilities remain distinct.
-- [Containers](https://github.com/UOR-Foundation/containers): empty repository
-  at the inspected snapshot; no implementation is asserted.
+
+Repositories that have been folded into the projects above, or retired, are
+archived and read-only; each one's README or description points to its new home.
+The
+[consolidation decision log](https://github.com/UOR-Foundation/.github/blob/main/toc/decisions.md)
+records why.
 
 [Browse all Foundation repositories](https://github.com/orgs/UOR-Foundation/repositories)
 for additional tooling, research, and project-specific sources.
