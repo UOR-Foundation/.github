@@ -110,7 +110,7 @@ repository that holds it.
 
 The
 [consolidation decision log](https://github.com/UOR-Foundation/.github/blob/main/toc/decisions.md)
-records the reasons for decisions made up to 2026-12-18. You can also
+records the reasons. You can also
 [browse all public repositories](https://github.com/orgs/UOR-Foundation/repositories).
 
 ## Governance and participation

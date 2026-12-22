@@ -11,11 +11,16 @@ The core set is decided (D4), and Alex Flom answered the phase 2 questions on
 ([his comment on RHA-temp#3](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7820367741)),
 recorded in D8 to D15. D16 names a default owner. D17 records how the archive
 vote is counted and when a repository can move. D18 sets D17's vote and notice
-aside: the archive moves now on the organization owner's authority. Some of
-those answers settle a gate only in principle and name work still to do; each
-entry says what is left. A row here becomes a decision only when its owner has
-answered. Lifecycle moves still follow the [TOC process](README.md): archiving a
-project takes a TOC simple majority.
+aside: the archive moves now on the organization owner's authority. D19 to D30
+record the organization owner's decisions of 2026-12-21 and 2026-12-22 and what
+was done under them. Some of those answers settle a gate only in principle and
+name work still to do; each entry says what is left. A row here becomes a
+decision only when its owner has answered. Lifecycle moves outside this
+consolidation still follow the [TOC process](README.md). For the consolidation's
+archive moves, D18 sets the TOC vote aside.
+
+The [retired repository list](retired-repositories.md) names each retired
+repository's archive address and current home.
 
 ## How to read this log
 
@@ -348,17 +353,227 @@ changing an entry's status, never by deleting history.
     moves.
 - **Source:** Kevin's answers in the RHA working channel on 2026-12-18.
 
+### D19. Prism App Store folds into prism-registry (G3, part)
+
+- **Status:** Decided and done. The Console source (D9) is still open.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-21.
+- **Decision:** `prism-app-store` folds into `prism-registry` as `store/` and is
+  published from the registry's site. `prism-webview` stays as supporting
+  hosting outside the core set. D30 later changes the `prism-webview` part.
+- **Done:**
+  [prism-registry#12](https://github.com/UOR-Foundation/prism-registry/pull/12)
+  merged on 2026-12-21 and the source was archived the same day. The store's
+  former Pages address redirects to the registry store.
+- **What it does not settle:** the Console's source lineage. D9 stays open.
+- **Source:**
+  [Kevin Knapp on RHA-temp#3, Dec 21](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7917600415).
+
+### D20. Foundry stays in the organization, and its platform, portal and Q fold in (G7)
+
+- **Status:** Decided and done. How `foundry` fits the portfolio is still open.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-21.
+- **Decision:** active repositories stay in the organization, so `foundry` is
+  not transferred to a personal account. `uor-foundry` folds into `foundry` as
+  `platform/`, `foundry-web` folds into `foundry` as `publisher/`, and `q` folds
+  into `community` as `q/`. Alex Flom stays the default maintainer (D16).
+- **Done:** [foundry#286](https://github.com/UOR-Foundation/foundry/pull/286)
+  and [community#58](https://github.com/UOR-Foundation/community/pull/58) merged
+  on 2026-12-21, and the three sources were archived the same day. Each source's
+  `main` history is kept as a Git bundle under the destination's
+  `migration-history/`, not as merge ancestry.
+- **Relation to D14:** D14 asked the maintainers to attest an owner and a
+  destination. No attestation is on record. This entry is the organization
+  owner's decision.
+- **Still to do:** decide how `foundry` fits the portfolio.
+- **Source:**
+  [Kevin Knapp on RHA-temp#3, Dec 21](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7930610770).
+
+### D21. kappa-registry folds into prism-registry
+
+- **Status:** Done on the organization owner's authority. D13's condition has
+  not been shown by a hosted run.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-21.
+- **Decision:** `kappa-registry` folds into `prism-registry` as `kappa/`.
+- **Done:**
+  [prism-registry#15](https://github.com/UOR-Foundation/prism-registry/pull/15)
+  merged on 2026-12-21 and the source was archived the same day.
+- **What is left:** D13 kept the storage endpoint "until the registry successor
+  demonstrates the same OCI and reconciliation behavior". The fold pull request
+  reports local reconciliation, federation, OCI and persistence tests. It cites
+  no hosted run, and it says that archiving does not resolve the items left open
+  on the source.
+- **Source:**
+  [RHA-temp#3 status of Dec 21](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7930026308)
+  and the fold pull request.
+
+### D22. atlas-core folds into lexlean
+
+- **Status:** Decided and done.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-21.
+- **Decision:** the Atlas model moves to `lexlean` as `research/atlas-core/`
+  with its source history.
+- **Done:** [lexlean#747](https://github.com/UOR-Foundation/lexlean/pull/747)
+  merged on 2026-12-21 and the source was archived the same day. The pull
+  request reports 167 of 167 theorems over 24 modules for both the source and
+  the import.
+- **Source:**
+  [RHA-temp#3 status of Dec 21](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7930026308)
+  and the fold pull request.
+
+### D23. The-Foundry is retired intact (G5, rest)
+
+- **Status:** Decided and done. It replaces the split in D11.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-22.
+- **Decision:** `The-Foundry` moves to the archive organization intact, as
+  historical research. Its proofs are not sorted into consuming repositories.
+- **What this does not claim:** that any active repository holds equivalent
+  proofs.
+- **Relation to D11:** D11 was Alex Flom's answer. He has not revisited it on
+  the record.
+- **Source:**
+  [Kevin Knapp on RHA-temp#3, Dec 22](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7931871779).
+
+### D24. Private repositories (G6)
+
+- **Status:** Decided for each of the four repositories named in D12.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-21 and 2026-12-22.
+- **Decision:** three of the four are retired, still private, with no public
+  import. The fourth stays active and private until its conformance gate passes.
+  A reviewed snapshot of its project hub, with synthetic fixtures and no private
+  history, was published in
+  [uor-framework#40](https://github.com/UOR-Foundation/uor-framework/pull/40)
+  under the MIT licence.
+- **Relation to D12:** D12 asked for each owner's review before any public
+  release. The snapshot went in on an organization-admin override. No approval
+  by Alex Flom is on record for it.
+- **Sources:** Kevin Knapp on RHA-temp#3:
+  [Dec 21](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7930977305),
+  [Dec 22, retirements](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7931524760),
+  [Dec 22, override](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7932132357)
+  and
+  [Dec 22, gate](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7932342417).
+
+### D25. The marketing repository stays private and independent
+
+- **Status:** Decided. It replaces the third item of D13.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-22.
+- **Decision:** the marketing repository named in D13 stays a permanent,
+  private, editable repository of its own. Its fold into `website` is withdrawn.
+  No further assets are published, and the banners already on the website stay.
+- **Source:**
+  [Kevin Knapp on RHA-temp#3, Dec 22](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7932387996).
+
+### D26. Thirteen is a projection, not a limit
+
+- **Status:** Decided. It qualifies D4.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-22.
+- **Decision:** the 13 in D4 was the expected result of the planned folds. It is
+  not a cap or a quota. Each consolidation is judged on whether it removes
+  duplication while keeping the deployment, ownership and privacy boundaries
+  that are needed. A separate Prism Console stays an option on its own merits
+  (D9).
+- **Source:**
+  [Kevin Knapp on RHA-temp#3, Dec 22](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7932467308).
+
+### D27. Prism is the technical entry point, and Foundation operations sit outside the map
+
+- **Status:** Decided. A final documentation reconciliation is still to do.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-22.
+- **Decision:** Prism is the technical entry point. UOR Framework defines the
+  architecture and Prism implements it. PrismPM builds Prism applications using
+  LexLean. Lifters holds the language integrations, and Prism Registry holds the
+  registry and application distribution. The Foundation's own repositories
+  (`.github`, `community`, `template` and administrative support) sit outside
+  the dependency map. This replaces D7's four-layer presentation on the
+  organization profile.
+- **Done:** the profile was rewritten in #53 and #55 to #58.
+- **Still to do:** reconcile the profile, the website and each active
+  repository's documentation with the final inventory before the consolidation
+  closes. [#54](https://github.com/UOR-Foundation/.github/issues/54), which
+  proposes a canonical entry point for building applications, is open.
+- **Sources:** Kevin Knapp on RHA-temp#3:
+  [Dec 22, closeout](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7933947812)
+  and
+  [Dec 22, review](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7934626561).
+
+### D28. UORust is renamed Lifters
+
+- **Status:** Decided and done. It completes the fourth item of D13.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-22.
+- **Decision:** the `UORust` repository is renamed `Lifters`. The Rust tool and
+  crate keep the name `uorust`.
+- **Done:** [Lifters#127](https://github.com/UOR-Foundation/Lifters/pull/127)
+  merged on 2026-12-22. The old repository address redirects. The installer
+  addresses under the former Pages path are served again from the organization's
+  Pages repository
+  ([uor-foundation.github.io#2](https://github.com/UOR-Foundation/uor-foundation.github.io/pull/2)).
+- **What is left:** D13 asked for package, install, release and redirect
+  compatibility.
+  [Lifters#129](https://github.com/UOR-Foundation/Lifters/pull/129), which
+  corrects the remaining references in the lifter READMEs, is a draft.
+- **Source:**
+  [Kevin Knapp on RHA-temp#3, Dec 22](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7934132123).
+
+### D29. The organization Pages repository is retained
+
+- **Status:** Decided.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-22.
+- **Decision:** `uor-foundation.github.io` stays. It serves redirects from the
+  former project-site addresses of renamed, folded and archived repositories.
+- **Reasons:** GitHub serves an organization's unclaimed Pages addresses only
+  from a repository with exactly this name, so it cannot fold into another
+  repository.
+- **Source:**
+  [RHA-temp#3 status of Dec 22](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7938848979)
+  and Kevin's instructions to the consolidation coordinator on 2026-12-22 to
+  deploy the redirects.
+
+### D30. prism-webview is archived in place
+
+- **Status:** Decided and done. It replaces the `prism-webview` part of D19.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-22.
+- **Decision:** `prism-webview` is archived in place in this organization. It is
+  not transferred, and it has no successor repository.
+- **Reasons:** the owner found no remaining use case for it.
+- **What still holds:** its Pages site and custom domain stay attached to the
+  archived repository, and the published files were still served on that date.
+  The site cannot be redeployed without unarchiving the repository.
+- **Source:** Kevin's instruction to the consolidation coordinator on
+  2026-12-22.
+
 ## Open
 
-| Gate           | What is still needed                                                                                                      | Owner                                  |
-| -------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
-| G3             | The live Console's upstream source, model κ and deployment lineage (D9)                                                   | Alex Flom                              |
-| G5             | The split of The-Foundry's proofs into foundational mathematics and LexLean tooling, with each group's consumer (D11)     | Alex Flom                              |
-| G6             | Each private repository owner's review of content and history for public release (D12)                                    | Each repository's owner                |
-| G7             | Each separate project's owner and destination, attested by its maintainers (D14). Alex Flom is the owner until then (D16) | Each project's maintainers; Ilya for q |
-| compression    | A measured Prism consumer to settle its packaging (D13)                                                                   | Alex Flom                              |
-| kappa-registry | The registry successor showing the same OCI and reconciliation behavior (D13)                                             | prism-registry maintainers             |
-| marketing-kit  | The list of cleared assets (D13)                                                                                          | Alex Flom                              |
-| atlas-core     | A licence and a re-run of the 167-theorem check before the Atlas model moves to `lexlean`                                 | atlas-core maintainers                 |
+| Gate           | What is still needed                                                                                                                                                                                                                                                                                                                                            | Owner                      |
+| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| G3             | The live Console's upstream source, model κ and deployment lineage (D9). No `prism-console` repository exists                                                                                                                                                                                                                                                   | Alex Flom                  |
+| G6             | The conformance gate of the one private repository that stays active (D24)                                                                                                                                                                                                                                                                                      | That repository's owner    |
+| compression    | A measured Prism consumer to settle its packaging (D13). A fold into `prism` is proposed in draft [prism#36](https://github.com/UOR-Foundation/prism/pull/36). It has not merged and the repository is active                                                                                                                                                   | Alex Flom                  |
+| mnist          | Its fold into `prismpm` is proposed in drafts [prismpm#1009](https://github.com/UOR-Foundation/prismpm/pull/1009) and [prismpm#1010](https://github.com/UOR-Foundation/prismpm/pull/1010). They have not merged and the repository is active. The fold waits for the SDK release tracked in [prismpm#194](https://github.com/UOR-Foundation/prismpm/issues/194) | prismpm maintainers        |
+| foundry        | How `foundry` fits the portfolio (D20)                                                                                                                                                                                                                                                                                                                          | Kevin Knapp                |
+| uor-r4         | The merge-back of the work in `Casey-allard/R4` (D5)                                                                                                                                                                                                                                                                                                            | Casey                      |
+| kappa-registry | A hosted demonstration of the OCI and reconciliation behavior in `prism-registry`, and a disposition for the items left open on the archived source (D13, D21)                                                                                                                                                                                                  | prism-registry maintainers |
+| Entry point    | An answer to [#54](https://github.com/UOR-Foundation/.github/issues/54) (D27)                                                                                                                                                                                                                                                                                   | Kevin Knapp                |
+
+## Closed since 2026-12-18
+
+| Gate             | Closed by                                             |
+| ---------------- | ----------------------------------------------------- |
+| G5               | D23: The-Foundry retired intact                       |
+| G6, part         | D24: three private repositories retired               |
+| G7               | D20: the Foundry platform, the portal and Q folded in |
+| Marketing assets | D25: the repository stays independent                 |
+| atlas-core       | D22: folded into `lexlean`                            |
 
 The questions behind each gate, and the answers, are on RHA-temp#3.
