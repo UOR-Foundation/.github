@@ -49,7 +49,8 @@ lifecycle review, standards, and contributor support.
 ## Folder Structure
 
 - `governance/` - Governance framework and change log
-- `toc/` - Project lifecycle and review process
+- `toc/` - Project lifecycle and review process, consolidation decisions and the
+  retired repository list
 - `.github/` - PR template and issue templates
 - root docs (`README`, `CONTRIBUTING`, `SECURITY`, `STANDARDS`,
   `CODE_OF_CONDUCT`) - core contributor experience
@@ -96,7 +97,9 @@ governance framework.
 | Security reporting and timelines      | [SECURITY.md](./SECURITY.md)                                     |
 | Behavior expectations and enforcement | [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md)                       |
 | Naming and versioning standards       | [STANDARDS.md](./STANDARDS.md)                                   |
-| Framework implementation and spec     | [UOR-Framework](https://github.com/UOR-Foundation/uor-framework) |
+| Framework architecture and spec       | [UOR-Framework](https://github.com/UOR-Foundation/uor-framework) |
+| Building software with UOR            | [Prism](https://github.com/UOR-Foundation/prism)                 |
+| A repository's former name            | [toc/retired-repositories.md](./toc/retired-repositories.md)     |
 
 ## Foundation Links
 
