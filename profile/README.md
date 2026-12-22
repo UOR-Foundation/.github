@@ -77,6 +77,7 @@ and checks their artifacts before listing them.
 | [Prism Foundry](https://github.com/UOR-Foundation/foundry)         | Browser-based application building, the organization model and the portal. |
 | [Prism Registry](https://github.com/UOR-Foundation/prism-registry) | Published applications, search, the store and registry storage.            |
 | [Compression](https://github.com/UOR-Foundation/compression)       | Encode and recover files with the UORC lossless codec.                     |
+| [MNIST](https://github.com/UOR-Foundation/mnist)                   | Follow a digit classifier from formal model to generated Rust library.     |
 | [UOR-R4](https://github.com/UOR-Foundation/uor-r4)                 | Investigate experimental geometric language models.                        |
 
 Each project documents its own release status and verification limits.
