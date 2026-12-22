@@ -16,6 +16,7 @@ application, or explore the research behind it.
 [**Try Prism →**](https://github.com/UOR-Foundation/prism#quick-start) ·
 [System map](#repository-map) · [Directory](#directory) ·
 [Foundation operations](#foundation-operations) ·
+[Retired repositories](#retired-repositories) ·
 [Contribute](#governance-and-participation)
 
 ## Repository map
@@ -91,12 +92,24 @@ the software dependency map.
 | Participation      | [Community](https://github.com/UOR-Foundation/community) for coordination, Discord ingestion and the Q assistant.                                                                 |
 | New projects       | [Template](https://github.com/UOR-Foundation/template) for the neutral repository starter.                                                                                        |
 | Public information | [Website](https://github.com/UOR-Foundation/website) for the Foundation site and [GitHub Pages](https://github.com/UOR-Foundation/uor-foundation.github.io) for legacy redirects. |
-| IDE hosting        | [Prism Webview](https://github.com/UOR-Foundation/prism-webview) for the isolated browser origin used by the IDE.                                                                 |
 
-**Looking for an older name?** Check the
-[archive](https://github.com/The-UOR-Foundation-Archive) and
-[consolidation decisions](https://github.com/UOR-Foundation/.github/blob/main/toc/decisions.md),
-or
+## Retired repositories
+
+Retired repositories are read-only. The
+[retired repository list](https://github.com/UOR-Foundation/.github/blob/main/toc/retired-repositories.md)
+gives each one's archive address and, where its work continues, the active
+repository that holds it.
+
+- Most moved to the
+  [Foundation archive](https://github.com/The-UOR-Foundation-Archive).
+- [Prism Webview](https://github.com/UOR-Foundation/prism-webview) was archived
+  in place on 2026-12-22. It has no successor repository.
+- UORust was renamed [Lifters](https://github.com/UOR-Foundation/Lifters) on
+  2026-12-22. The Rust tool inside it is still called UORust.
+
+The
+[consolidation decision log](https://github.com/UOR-Foundation/.github/blob/main/toc/decisions.md)
+records the reasons for decisions made up to 2026-12-18. You can also
 [browse all public repositories](https://github.com/orgs/UOR-Foundation/repositories).
 
 ## Governance and participation
