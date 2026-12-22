@@ -20,41 +20,41 @@ application, or explore the research behind it.
 
 ## Repository map
 
-**UOR Framework defines the architecture.** The dotted arrow shows how
-[Prism follows that architecture](https://github.com/UOR-Foundation/prism#how-it-fits-together).
-Start with Prism to build in Rust, or with LexLean to write a checked model.
-LexLean follows its
+**UOR Framework defines the architecture.**
+[Prism implements it in Rust](https://github.com/UOR-Foundation/prism#how-it-fits-together).
+[PrismPM builds and verifies Prism applications](https://github.com/UOR-Foundation/prismpm#why-prismpm-exists)
+using LexLean, which has its
 [own language specification](https://github.com/UOR-Foundation/lexlean/blob/main/SPEC.md).
 
-Solid arrows show how projects use tools or their outputs. For example, UORust
-uses the PrismPM SDK for verification. PrismPM packages applications that the
-registry can index. These relationships include development tools and published
-artifacts as well as library dependencies.
+Dotted arrows show architectural relationships. Solid arrows follow tools and
+artifacts to the projects that use them. A path through PrismPM does not imply a
+direct dependency on the Prism Rust crate.
 
 ```mermaid
 flowchart TD
     D["UOR Framework<br/>Defines the architecture"] -.-> P["Prism<br/>Rust toolkit"]
     P --> R["Rust applications<br/>Use Prism APIs"]
     L["LexLean<br/>Compiles models"]
-    L --> B["PrismPM<br/>Builds packages"]
+    P -.-> B["PrismPM<br/>Builds Prism apps"]
+    L --> B
     L --> M["MCP<br/>Models tools"]
     B --> U["Lifters<br/>Translate source"]
     B --> F["Prism Foundry<br/>Build apps"]
-    B --> G["Prism Registry<br/>Index apps"]
+    B --> H["Published apps<br/>Holo artifacts"]
+    H --> G["Prism Registry<br/>Indexes apps"]
     classDef root fill:#133451,color:#fff,stroke:#32c4bd,stroke-width:3px
     classDef tool fill:#e0f2f1,color:#103e42,stroke:#288680
     classDef project fill:#edf2fa,color:#1d3554,stroke:#738baa
     class D root
     class P,L,B tool
-    class R,M,U,F,G project
+    class R,M,U,F,G,H project
 ```
 
-**Follow the model path.** The
-[MCP project](https://github.com/UOR-Foundation/mcp/blob/main/lexlean.toml)
-declares a LexLean model. The [MCP core](https://github.com/UOR-Foundation/mcp)
-describes the protocol rules, while the
-[LexLean MCP server](https://github.com/UOR-Foundation/mcp/tree/main/lexlean-mcp)
-uses that core to expose tools.
+**Follow the application path.** UORust, the Rust tool in Lifters, creates Prism
+projects and uses the PrismPM SDK for verification. Prism Foundry is built with
+PrismPM. Publishing is separate. The registry
+[discovers published apps](https://github.com/UOR-Foundation/prism-registry#how-an-app-gets-listed)
+and checks their artifacts before listing them.
 
 ## Directory
 
