@@ -6,116 +6,71 @@
 [![Governance](https://img.shields.io/badge/policy-governance-718096)](../governance/GOVERNANCE.md)
 [![Security reporting](https://img.shields.io/badge/security-reporting-718096)](../SECURITY.md)
 
-[Repository map](#repository-map) ·
-[Contributing](#governance-and-participation)
+**How can two programs tell they are working with the same object?** The
+Universal Object Reference (UOR) framework defines shared ways to describe and
+identify digital objects. [Prism](https://github.com/UOR-Foundation/prism) is
+the technical starting point. Its Rust toolkit lets you work with data shapes,
+content addresses and operations on those objects.
 
-Digital information often has different names and descriptions across programs.
-That makes it harder to tell whether two systems are working with the same
-object or whether a technical claim has been checked.
-
-The Universal Object Reference (UOR) framework explores shared rules for
-identifying and describing digital objects. The UOR Foundation stewards that
-framework and its related open-source projects, keeping project decisions and
-contribution paths accessible to the public.
-
-**Choose a starting point:** explore
-[applications](#applications-and-experiences), build with
-[developer libraries](#developer-libraries-and-integration), inspect the
-[core framework](#core-framework-and-standards), or learn how to
-[participate](#governance-and-participation).
-
-The links below are starting points, not claims that every project is released,
-certified, or production-ready. Each repository defines its own current
-capabilities, limitations, and verification evidence.
-
-## Contents
-
-- [Repository map](#repository-map)
-  - [Applications and experiences](#applications-and-experiences)
-  - [Modeling and verification](#modeling-and-verification)
-  - [Developer libraries and integration](#developer-libraries-and-integration)
-  - [Core framework and standards](#core-framework-and-standards)
-  - [Supporting infrastructure and examples](#supporting-infrastructure-and-examples)
-  - [Research and experimental projects](#research-and-experimental-projects)
-  - [Repository history](#repository-history)
-- [Governance and participation](#governance-and-participation)
+[Explore the ecosystem](#repository-map) ·
+[Foundation operations](#foundation-operations) ·
+[Contribute](#governance-and-participation)
 
 ## Repository map
 
-Start with applications and work toward the lower-level tools and shared
-definitions that make them possible. The groups describe each repository's
-**primary role**, not maturity, certification, or a strict dependency chain.
-Follow each project's README for its actual capabilities and verification
-status.
+Read from the top down. Solid arrows show what a project supplies to the next
+step. The dotted line connects two ways to build with UOR. You can use the Rust
+library directly or start from a model without importing Prism.
 
-### Applications and experiences
+```mermaid
+flowchart TD
+    P["Prism · UOR toolkit"]
+    P -->|Rust APIs| R["Rust applications"]
+    P -.->|Model-driven path| L["LexLean · compiler"]
+    L -->|Compiles models for| B["PrismPM · build and package"]
+    L -->|Models the protocol core| M["MCP · agent tools"]
+    B -->|Builds| F["Prism Foundry"]
+    B -->|Checks projections| U["UORust"]
+    B -->|Builds apps indexed by| G["Prism Registry"]
+    classDef root fill:#123753,stroke:#6acbe0,color:#ffffff
+    class P root
+```
 
-- [Prism Foundry](https://github.com/UOR-Foundation/foundry): browser-facing
-  application creation and verification experience; review its documented proof
-  scope and deployment boundaries. It also houses the UOR Foundry model and
-  Foundry Web portal.
-- [UORust](https://github.com/UOR-Foundation/UORust): builds source-linked
-  descriptions of Rust projects and records unsupported cases; it now also holds
-  the Python, C, JavaScript and Three.js lifters (UOPython, UORC, UORJ,
-  UOThree).
-- [Foundation website](https://github.com/UOR-Foundation/website): source for
-  the public Foundation website and its publication workflow.
+### Follow a project through the system
 
-### Modeling and verification
+- **Use the library.** Start with the
+  [Prism quick start](https://github.com/UOR-Foundation/prism#quick-start) to
+  admit a data shape. The
+  [UOR Framework](https://github.com/UOR-Foundation/uor-framework) documents the
+  concepts behind it.
+- **Build from a model.** [LexLean](https://github.com/UOR-Foundation/lexlean)
+  compiles controlled source into Lean-checkable programs.
+  [PrismPM](https://github.com/UOR-Foundation/prismpm) builds packages and
+  verification evidence.
+  [Prism Foundry](https://github.com/UOR-Foundation/foundry) is a browser
+  application built with that toolchain.
+- **Connect existing software.**
+  [UORust](https://github.com/UOR-Foundation/UORust) projects Rust workspaces
+  into models. [MCP](https://github.com/UOR-Foundation/mcp) models how clients
+  discover and use tools and resources.
+- **Find published work.**
+  [Prism Registry](https://github.com/UOR-Foundation/prism-registry) supports
+  package discovery and publication. Each project documents its own release
+  status and verification limits.
 
-- [PrismPM](https://github.com/UOR-Foundation/prismpm): model-driven builds,
-  application artifacts, and verification evidence, including the calculator
-  example, the dataflow-policy app from prism-code and the Prism DevRel learning
-  material.
-- [LexLean](https://github.com/UOR-Foundation/lexlean): turns controlled
-  technical source into readable documents and Lean-checkable programs. The
-  repository also includes the Atlas Core research model.
+## Foundation operations
 
-### Developer libraries and integration
+The Foundation maintains the
+[organization policies](https://github.com/UOR-Foundation/.github),
+[community coordination](https://github.com/UOR-Foundation/community) and
+[repository template](https://github.com/UOR-Foundation/template). These support
+contributors across projects and are separate from the technical dependencies
+above.
 
-- [Prism](https://github.com/UOR-Foundation/prism): Rust toolkit exposing
-  supported UOR building blocks through one developer interface, with UOR-ADDR
-  content addressing and UOR-MATMUL matrix multiplication as workspace crates.
-- [MCP](https://github.com/UOR-Foundation/mcp): modeled protocol core and the
-  LexLean MCP server built on it; consult its conformance status.
-
-### Core framework and standards
-
-- [UOR Framework](https://github.com/UOR-Foundation/uor-framework): shared
-  vocabulary, generated interfaces, and framework-level checks, plus the UOR JCS
-  NFC canonicalization profile, the OOO manuscript and the F1 research line.
-
-### Supporting infrastructure and examples
-
-- [Template](https://github.com/UOR-Foundation/template): technology-neutral
-  repository seed, separate from the producer's own authority and evidence.
-- [Prism Registry](https://github.com/UOR-Foundation/prism-registry):
-  content-addressed application discovery and publication tooling, including
-  Holo Search, the Prism App Store and Kappa Registry.
-- [Prism Webview](https://github.com/UOR-Foundation/prism-webview): dedicated
-  hosting origin for versioned IDE webview assets.
-- [Community](https://github.com/UOR-Foundation/community): modeled Foundation
-  community decisions and their operational boundaries, including the
-  GrimoireLab Discord ingestion and the Q assistant.
-
-### Research and experimental projects
-
-- [UOR-R4](https://github.com/UOR-Foundation/uor-r4): experimental geometric
-  language modeling; pre-alpha research, not a conversational product.
-- [Compression](https://github.com/UOR-Foundation/compression): UORC compression
-  research and implementation work.
-- [MNIST](https://github.com/UOR-Foundation/mnist): modeled machine-learning
-  example and research work.
-
-### Repository history
-
-The [Foundation archive](https://github.com/The-UOR-Foundation-Archive)
-preserves retired repositories. See the
-[consolidation decision log](https://github.com/UOR-Foundation/.github/blob/main/toc/decisions.md)
-for the rationale behind the migrations.
-
-[Browse all Foundation repositories](https://github.com/orgs/UOR-Foundation/repositories)
-for additional tooling, research, and project-specific sources.
+[Browse all repositories](https://github.com/orgs/UOR-Foundation/repositories)
+for research, examples and hosting infrastructure. For earlier project names,
+see the [archive](https://github.com/The-UOR-Foundation-Archive) and
+[consolidation decisions](https://github.com/UOR-Foundation/.github/blob/main/toc/decisions.md).
 
 ## Governance and participation
 
@@ -133,4 +88,3 @@ documents.
 - [Repository standards](https://github.com/UOR-Foundation/.github/blob/main/STANDARDS.md)
 - [Project lifecycle](https://github.com/UOR-Foundation/.github/blob/main/toc/README.md)
 - [Security reporting](https://github.com/UOR-Foundation/.github/blob/main/SECURITY.md)
-- [Community model](https://github.com/UOR-Foundation/community)
