@@ -66,7 +66,7 @@ and checks their artifacts before listing them.
 | [**Prism**](https://github.com/UOR-Foundation/prism)             | Admit a data shape in Rust or work with content addresses and matrix operations.                                                                       |
 | [LexLean](https://github.com/UOR-Foundation/lexlean)             | Turn a written model into readable documentation and Lean-checkable programs.                                                                          |
 | [PrismPM](https://github.com/UOR-Foundation/prismpm)             | Build a package, inspect verification evidence or try the developer tools.                                                                             |
-| [Lifters](https://github.com/UOR-Foundation/UORust)              | Project an existing codebase into a model. The Rust tool is UORust. The repository also houses Python, C, JavaScript, TypeScript and Three.js lifters. |
+| [Lifters](https://github.com/UOR-Foundation/Lifters)             | Project an existing codebase into a model. The Rust tool is UORust. The repository also houses Python, C, JavaScript, TypeScript and Three.js lifters. |
 | [MCP](https://github.com/UOR-Foundation/mcp)                     | Explore how clients discover tools and resources, or inspect the LexLean MCP server.                                                                   |
 
 ### Applications and research
