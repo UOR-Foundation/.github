@@ -20,35 +20,41 @@ application, or explore the research behind it.
 
 ## Repository map
 
-Start at Prism. Dotted arrows show related concepts and alternative ways into
-the ecosystem. Solid arrows show what each tool provides to the next project.
-The labels describe the relationship, including where a tool is used only during
-development.
+**UOR Framework defines the architecture.** The dotted arrow shows how
+[Prism follows that architecture](https://github.com/UOR-Foundation/prism#how-it-fits-together).
+Start with Prism to build in Rust, or with LexLean to write a checked model.
+LexLean follows its
+[own language specification](https://github.com/UOR-Foundation/lexlean/blob/main/SPEC.md).
+
+Solid arrows show how projects use tools or their outputs. For example, UORust
+uses the PrismPM SDK for verification. PrismPM packages applications that the
+registry can index. These relationships include development tools and published
+artifacts as well as library dependencies.
 
 ```mermaid
 flowchart TD
-    P["Prism<br/>Rust toolkit"]
-    P -.-> D["UOR Framework<br/>Defines objects"]
+    D["UOR Framework<br/>Defines the architecture"] -.-> P["Prism<br/>Rust toolkit"]
     P --> R["Rust applications<br/>Use Prism APIs"]
-    P -.-> L["LexLean<br/>Compiles models"]
+    L["LexLean<br/>Compiles models"]
     L --> B["PrismPM<br/>Builds packages"]
     L --> M["MCP<br/>Models tools"]
-    L --> N["MNIST<br/>Tests a classifier"]
-    B --> U["Lifters<br/>Project code"]
+    B --> U["Lifters<br/>Translate source"]
     B --> F["Prism Foundry<br/>Build apps"]
     B --> G["Prism Registry<br/>Index apps"]
     classDef root fill:#133451,color:#fff,stroke:#32c4bd,stroke-width:3px
     classDef tool fill:#e0f2f1,color:#103e42,stroke:#288680
     classDef project fill:#edf2fa,color:#1d3554,stroke:#738baa
-    class P root
-    class L,B tool
-    class D,R,M,N,U,F,G project
+    class D root
+    class P,L,B tool
+    class R,M,U,F,G project
 ```
 
-**Follow one build.** Open the
-[calculator model](https://github.com/UOR-Foundation/prismpm/tree/main/examples/calculator-example).
-LexLean checks the model. PrismPM packages the application. Publication is a
-separate step. The registry indexes eligible published applications.
+**Follow the model path.** The
+[MCP project](https://github.com/UOR-Foundation/mcp/blob/main/lexlean.toml)
+declares a LexLean model. The [MCP core](https://github.com/UOR-Foundation/mcp)
+describes the protocol rules, while the
+[LexLean MCP server](https://github.com/UOR-Foundation/mcp/tree/main/lexlean-mcp)
+uses that core to expose tools.
 
 ## Directory
 
@@ -56,8 +62,8 @@ separate step. The registry indexes eligible published applications.
 
 | Project                                                          | Start here when you want to…                                                                                                                           |
 | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [**Prism**](https://github.com/UOR-Foundation/prism)             | Admit a data shape in Rust or work with content addresses and matrix operations.                                                                       |
 | [UOR Framework](https://github.com/UOR-Foundation/uor-framework) | Look up the vocabulary and formal definitions behind a UOR object.                                                                                     |
+| [**Prism**](https://github.com/UOR-Foundation/prism)             | Admit a data shape in Rust or work with content addresses and matrix operations.                                                                       |
 | [LexLean](https://github.com/UOR-Foundation/lexlean)             | Turn a written model into readable documentation and Lean-checkable programs.                                                                          |
 | [PrismPM](https://github.com/UOR-Foundation/prismpm)             | Build a package, inspect verification evidence or try the developer tools.                                                                             |
 | [Lifters](https://github.com/UOR-Foundation/UORust)              | Project an existing codebase into a model. The Rust tool is UORust. The repository also houses Python, C, JavaScript, TypeScript and Three.js lifters. |
@@ -69,7 +75,6 @@ separate step. The registry indexes eligible published applications.
 | ------------------------------------------------------------------ | -------------------------------------------------------------------------- |
 | [Prism Foundry](https://github.com/UOR-Foundation/foundry)         | Browser-based application building, the organization model and the portal. |
 | [Prism Registry](https://github.com/UOR-Foundation/prism-registry) | Published applications, search, the store and registry storage.            |
-| [MNIST](https://github.com/UOR-Foundation/mnist)                   | Compare a verified classifier with its measured prediction accuracy.       |
 | [Compression](https://github.com/UOR-Foundation/compression)       | Encode and recover files with the UORC lossless codec.                     |
 | [UOR-R4](https://github.com/UOR-Foundation/uor-r4)                 | Investigate experimental geometric language models.                        |
 
