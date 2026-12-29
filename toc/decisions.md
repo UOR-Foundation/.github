@@ -442,13 +442,13 @@ changing an entry's status, never by deleting history.
 
 ### D24. Private repositories (G6)
 
-- **Status:** Decided for each of the four repositories named in D12.
+- **Status:** Decided and done for each of the four repositories named in D12.
 - **Owner:** Kevin Knapp (organization owner).
-- **Date:** 2026-12-21 and 2026-12-22.
+- **Date:** 2026-12-21, 2026-12-22 and 2026-12-29.
 - **Decision:** three of the four are retired, still private, with no public
-  import. The fourth stays active and private until its conformance gate passes.
-  A reviewed snapshot of its project hub, with synthetic fixtures and no private
-  history, was published in
+  import. The fourth stayed active and private until its conformance gate
+  passed. A reviewed snapshot of its project hub, with synthetic fixtures and no
+  private history, was published in
   [uor-framework#40](https://github.com/UOR-Foundation/uor-framework/pull/40)
   under the MIT licence.
 - **Conformance gate:** it passed on 2026-12-29. All 151 rows of the raw matrix
@@ -457,8 +457,9 @@ changing an entry's status, never by deleting history.
   Kevin Knapp decided to record it as passed in
   [uor-framework#44](https://github.com/UOR-Foundation/uor-framework/pull/44).
   The result covers an unreleased `uor-addr` build and the profile's reference
-  implementation. The code owner has not reviewed the change. The repository
-  itself is unchanged by this entry.
+  implementation. The code owner has not reviewed the change.
+- **Fourth repository:** after the gate passed, it was archived and transferred
+  to the archive organization on 2026-12-29. It stays private.
 - **Relation to D12:** D12 asked for each owner's review before any public
   release. The snapshot went in on an organization-admin override. No approval
   by Alex Flom is on record for it.
@@ -468,6 +469,7 @@ changing an entry's status, never by deleting history.
   [Dec 22, override](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7932132357)
   and
   [Dec 22, gate](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7932342417).
+  Kevin's instruction on 2026-12-29 for the fourth repository.
 
 ### D25. The marketing repository stays private and independent
 
@@ -622,7 +624,6 @@ changing an entry's status, never by deleting history.
 | Gate           | What is still needed                                                                                                                                           | Owner                      |
 | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
 | G3             | The live Console's upstream source, model κ and deployment lineage (D9). No `prism-console` repository exists                                                  | Alex Flom                  |
-| G6             | What happens to the one private repository that stays active, now that its conformance gate has passed (D24)                                                   | That repository's owner    |
 | foundry        | How `foundry` fits the portfolio (D20)                                                                                                                         | Kevin Knapp                |
 | uor-r4         | The merge-back of the work in `Casey-allard/R4` (D5)                                                                                                           | Casey                      |
 | kappa-registry | A hosted demonstration of the OCI and reconciliation behavior in `prism-registry`, and a disposition for the items left open on the archived source (D13, D21) | prism-registry maintainers |
@@ -633,7 +634,7 @@ changing an entry's status, never by deleting history.
 | Gate             | Closed by                                                                  |
 | ---------------- | -------------------------------------------------------------------------- |
 | G5               | D23: The-Foundry retired intact                                            |
-| G6, part         | D24: three private repositories retired                                    |
+| G6               | D24: all four private repositories retired                                 |
 | G7               | D20: the Foundry platform, the portal and Q folded in                      |
 | Marketing assets | D25: the repository stays independent; D33: nine social previews published |
 | atlas-core       | D22: folded into `lexlean`                                                 |
