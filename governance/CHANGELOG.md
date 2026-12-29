@@ -4,6 +4,11 @@ All source-verified changes to the UOR Foundation Governance Framework are
 documented here. The active [Framework v2.3](GOVERNANCE.md) remains the policy
 authority; this history is not a substitute for an accepted owner decision.
 
+## Correction — 2026-12-29
+
+- Section 13 listed UOR-Framework as an Apache-2.0 exception. Its licence file
+  is MIT, so the exception is removed. The licence and the policy are unchanged.
+
 ## [2.3] — 2026-12-10
 
 ### Added

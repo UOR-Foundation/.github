@@ -536,7 +536,10 @@ changing an entry's status, never by deleting history.
 - **What is left:** D13 asked for package, install, release and redirect
   compatibility.
   [Lifters#129](https://github.com/UOR-Foundation/Lifters/pull/129), which
-  corrects the remaining references in the lifter READMEs, is a draft.
+  corrects the remaining references in the lifter READMEs, merged on 2026-12-29.
+- **Name:** `Lifters` keeps its capital letter, as an exception to the lowercase
+  rule in [STANDARDS.md](../STANDARDS.md). Kevin Knapp decided this on
+  2026-12-29.
 - **Source:**
   [Kevin Knapp on RHA-temp#3, Dec 22](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7934132123).
 
