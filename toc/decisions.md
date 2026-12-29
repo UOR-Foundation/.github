@@ -11,14 +11,14 @@ The core set is decided (D4), and Alex Flom answered the phase 2 questions on
 ([his comment on RHA-temp#3](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7820367741)),
 recorded in D8 to D15. D16 names a default owner. D17 records how the archive
 vote is counted and when a repository can move. D18 sets D17's vote and notice
-aside: the archive moves now on the organization owner's authority. D19 to D32
+aside: the archive moves now on the organization owner's authority. D19 to D33
 record the organization owner's decisions from 2026-12-21 to 2026-12-29 and what
 was done under them; recording D19 to D30 was approved on 2026-12-22, and D31
-and D32 on 2026-12-29. Some of those answers settle a gate only in principle and
-name work still to do; each entry says what is left. A row here becomes a
-decision only when its owner has answered. Lifecycle moves outside this
-consolidation still follow the [TOC process](README.md). For the consolidation's
-archive moves, D18 sets the TOC vote aside.
+and D32 on 2026-12-29. D33 is dated the same day. Some of those answers settle a
+gate only in principle and name work still to do; each entry says what is left.
+A row here becomes a decision only when its owner has answered. Lifecycle moves
+outside this consolidation still follow the [TOC process](README.md). For the
+consolidation's archive moves, D18 sets the TOC vote aside.
 
 The [retired repository list](retired-repositories.md) names each retired
 repository's archive address and current home. RHA-temp is a private repository,
@@ -442,15 +442,24 @@ changing an entry's status, never by deleting history.
 
 ### D24. Private repositories (G6)
 
-- **Status:** Decided for each of the four repositories named in D12.
+- **Status:** Decided and done for each of the four repositories named in D12.
 - **Owner:** Kevin Knapp (organization owner).
-- **Date:** 2026-12-21 and 2026-12-22.
+- **Date:** 2026-12-21, 2026-12-22 and 2026-12-29.
 - **Decision:** three of the four are retired, still private, with no public
-  import. The fourth stays active and private until its conformance gate passes.
-  A reviewed snapshot of its project hub, with synthetic fixtures and no private
-  history, was published in
+  import. The fourth stayed active and private until its conformance gate
+  passed. A reviewed snapshot of its project hub, with synthetic fixtures and no
+  private history, was published in
   [uor-framework#40](https://github.com/UOR-Foundation/uor-framework/pull/40)
   under the MIT licence.
+- **Conformance gate:** it passed on 2026-12-29. All 151 rows of the raw matrix
+  held on both implementations, with matching error codes, in a
+  [run on `uor-framework` main](https://github.com/UOR-Foundation/uor-framework/actions/runs/52613079416).
+  Kevin Knapp decided to record it as passed in
+  [uor-framework#44](https://github.com/UOR-Foundation/uor-framework/pull/44).
+  The result covers an unreleased `uor-addr` build and the profile's reference
+  implementation. The code owner has not reviewed the change.
+- **Fourth repository:** after the gate passed, it was archived and transferred
+  to the archive organization on 2026-12-29. It stays private.
 - **Relation to D12:** D12 asked for each owner's review before any public
   release. The snapshot went in on an organization-admin override. No approval
   by Alex Flom is on record for it.
@@ -460,10 +469,12 @@ changing an entry's status, never by deleting history.
   [Dec 22, override](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7932132357)
   and
   [Dec 22, gate](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7932342417).
+  Kevin's instruction on 2026-12-29 for the fourth repository.
 
 ### D25. The marketing repository stays private and independent
 
-- **Status:** Decided. It replaces the third item of D13.
+- **Status:** Decided. It replaces the third item of D13. D33 replaces its line
+  on publishing further assets.
 - **Owner:** Kevin Knapp (organization owner).
 - **Date:** 2026-12-22.
 - **Decision:** the marketing repository named in D13 stays a permanent,
@@ -594,12 +605,25 @@ changing an entry's status, never by deleting history.
   the example's lock files to a published SDK.
 - **Source:** Kevin's instruction on 2026-12-29.
 
+### D33. Nine repositories get a social preview image
+
+- **Status:** Decided and done. It replaces the line in D25 that no further
+  assets are published.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-29.
+- **Decision:** nine images from the marketing repository are published, each as
+  the GitHub social preview of one repository: `.github`, `community`,
+  `foundry`, `mcp`, `prism`, `prism-registry`, `prismpm`,
+  `uor-foundation.github.io` and `website`. No other asset is covered. The
+  marketing repository stays private and independent (D25).
+- **Done:** all nine were set on 2026-12-29.
+- **Source:** Kevin's instruction on 2026-12-29.
+
 ## Open
 
 | Gate           | What is still needed                                                                                                                                           | Owner                      |
 | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
 | G3             | The live Console's upstream source, model κ and deployment lineage (D9). No `prism-console` repository exists                                                  | Alex Flom                  |
-| G6             | The conformance gate of the one private repository that stays active (D24)                                                                                     | That repository's owner    |
 | foundry        | How `foundry` fits the portfolio (D20)                                                                                                                         | Kevin Knapp                |
 | uor-r4         | The merge-back of the work in `Casey-allard/R4` (D5)                                                                                                           | Casey                      |
 | kappa-registry | A hosted demonstration of the OCI and reconciliation behavior in `prism-registry`, and a disposition for the items left open on the archived source (D13, D21) | prism-registry maintainers |
@@ -607,14 +631,14 @@ changing an entry's status, never by deleting history.
 
 ## Closed since 2026-12-18
 
-| Gate             | Closed by                                             |
-| ---------------- | ----------------------------------------------------- |
-| G5               | D23: The-Foundry retired intact                       |
-| G6, part         | D24: three private repositories retired               |
-| G7               | D20: the Foundry platform, the portal and Q folded in |
-| Marketing assets | D25: the repository stays independent                 |
-| atlas-core       | D22: folded into `lexlean`                            |
-| compression      | D31: folded into `prism`                              |
-| mnist            | D32: folded into `prismpm`                            |
+| Gate             | Closed by                                                                  |
+| ---------------- | -------------------------------------------------------------------------- |
+| G5               | D23: The-Foundry retired intact                                            |
+| G6               | D24: all four private repositories retired                                 |
+| G7               | D20: the Foundry platform, the portal and Q folded in                      |
+| Marketing assets | D25: the repository stays independent; D33: nine social previews published |
+| atlas-core       | D22: folded into `lexlean`                                                 |
+| compression      | D31: folded into `prism`                                                   |
+| mnist            | D32: folded into `prismpm`                                                 |
 
 The questions behind each gate, and the answers, are on RHA-temp#3.
