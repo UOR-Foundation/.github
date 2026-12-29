@@ -621,13 +621,15 @@ changing an entry's status, never by deleting history.
 
 ## Open
 
-| Gate           | What is still needed                                                                                                                                           | Owner                      |
-| -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
-| G3             | The live Console's upstream source, model κ and deployment lineage (D9). No `prism-console` repository exists                                                  | Alex Flom                  |
-| foundry        | How `foundry` fits the portfolio (D20)                                                                                                                         | Kevin Knapp                |
-| uor-r4         | The merge-back of the work in `Casey-allard/R4` (D5)                                                                                                           | Casey                      |
-| kappa-registry | A hosted demonstration of the OCI and reconciliation behavior in `prism-registry`, and a disposition for the items left open on the archived source (D13, D21) | prism-registry maintainers |
-| Entry point    | An answer to [#54](https://github.com/UOR-Foundation/.github/issues/54) (D27)                                                                                  | Kevin Knapp                |
+| Gate                   | What is still needed                                                                                                                                                                                                                                           | Owner                      |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| G3                     | The live Console's upstream source, model κ and deployment lineage (D9). No `prism-console` repository exists. The kernel packaging in D10 also waits on this                                                                                                  | Alex Flom                  |
+| foundry                | How `foundry` fits the portfolio (D20)                                                                                                                                                                                                                         | Kevin Knapp                |
+| uor-r4                 | The merge-back of the work in `Casey-allard/R4` (D5)                                                                                                                                                                                                           | Casey                      |
+| kappa-registry         | A hosted demonstration of the OCI and reconciliation behavior in `prism-registry`, and a disposition for the items left open on the archived source (D13, D21)                                                                                                 | prism-registry maintainers |
+| Entry point            | An answer to [#54](https://github.com/UOR-Foundation/.github/issues/54) (D27)                                                                                                                                                                                  | Kevin Knapp                |
+| Package pages          | The crates.io, npm and PyPI pages of `uor-addr`, and the crates.io page of `uor-matmul`, still link to the retired repositories. The package manifests in `prism` still carry those addresses, so they change first and the pages follow with the next release | prism maintainers          |
+| Archived pull requests | Six unmerged contributions stay readable on archived repositories: f1 #1 and #2, kappa-distribution #1, compression #185 and #187, foundry-web #47. Their authors can bring the work to the active repository in a new pull request                            | Each author                |
 
 ## Closed since 2026-12-18
 
