@@ -21,8 +21,11 @@ outside this consolidation still follow the [TOC process](README.md). For the
 consolidation's archive moves, D18 sets the TOC vote aside.
 
 The [retired repository list](retired-repositories.md) names each retired
-repository's archive address and current home. RHA-temp is a private repository,
-so its links open only for members who have access to it.
+repository's archive address and current home. RHA-temp, the private working
+repository for this consolidation, was closed, archived and moved to the archive
+organization on 2026-12-29. It stays private. Links to it below redirect there
+and open only for people who have access. The decisions themselves are recorded
+in full on this page.
 
 ## How to read this log
 
@@ -339,7 +342,7 @@ changing an entry's status, never by deleting history.
     that D17 needs can't be produced.
   - Kevin reports that Alex Flom approved proceeding, in a conversation outside
     this repository. That approval is Kevin's report, not a quote, and Alex can
-    confirm or correct it on RHA-temp#3.
+    confirm or correct it in an issue in this repository.
   - A transfer keeps a repository's history, issues, pull requests and releases,
     redirects its web and git URLs, and can be reversed by transferring it back.
     Nothing is deleted.
@@ -643,4 +646,5 @@ changing an entry's status, never by deleting history.
 | compression      | D31: folded into `prism`                                                   |
 | mnist            | D32: folded into `prismpm`                                                 |
 
-The questions behind each gate, and the answers, are on RHA-temp#3.
+The questions behind each gate, and the answers, are on RHA-temp#3, which is
+archived and private.
