@@ -207,9 +207,8 @@ Baseline response targets:
 
 - Default license policy is MIT across foundation repos.
 - Exceptions require owner approval and clear documentation.
-- Current known exception:
-  [UOR-Framework](https://github.com/UOR-Foundation/UOR-Framework) uses
-  Apache-2.0.
+- [uor-framework](https://github.com/UOR-Foundation/uor-framework) is MIT.
+  Earlier versions of this page listed it as an Apache-2.0 exception.
 
 ---
 

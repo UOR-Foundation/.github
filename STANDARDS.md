@@ -10,7 +10,9 @@ Related docs: [README.md](./README.md) ·
 ## Naming Conventions
 
 - Repository names: all lowercase, hyphen-separated. Preferred:
-  `uor-{domain}-{function}` (e.g., `uor-math-formalization`).
+  `uor-{domain}-{function}` (e.g., `uor-math-formalization`). `Lifters` is an
+  exception: it keeps its capital letter (D28 in the
+  [decision log](toc/decisions.md)).
 - No version numbers in repo names (use tags).
 - Branch names: `{type}/{issue#}-{short-description}` (e.g.,
   `feat/42-add-parser`).
