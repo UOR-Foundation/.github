@@ -13,7 +13,8 @@ recorded in D8 to D15. D16 names a default owner. D17 records how the archive
 vote is counted and when a repository can move. D18 sets D17's vote and notice
 aside: the archive moves now on the organization owner's authority. D19 to D32
 record the organization owner's decisions from 2026-12-21 to 2026-12-29 and what
-was done under them. Some of those answers settle a gate only in principle and
+was done under them; recording D19 to D30 was approved on 2026-12-22, and D31
+and D32 on 2026-12-29. Some of those answers settle a gate only in principle and
 name work still to do; each entry says what is left. A row here becomes a
 decision only when its owner has answered. Lifecycle moves outside this
 consolidation still follow the [TOC process](README.md). For the consolidation's
