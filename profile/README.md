@@ -72,13 +72,13 @@ and checks their artifacts before listing them.
 
 ### Applications and research
 
-| Project                                                            | What to explore                                                            |
-| ------------------------------------------------------------------ | -------------------------------------------------------------------------- |
-| [Prism Foundry](https://github.com/UOR-Foundation/foundry)         | Browser-based application building, the organization model and the portal. |
-| [Prism Registry](https://github.com/UOR-Foundation/prism-registry) | Published applications, search, the store and registry storage.            |
-| [Compression](https://github.com/UOR-Foundation/compression)       | Encode and recover files with the UORC lossless codec.                     |
-| [MNIST](https://github.com/UOR-Foundation/mnist)                   | Follow a digit classifier from formal model to generated Rust library.     |
-| [UOR-R4](https://github.com/UOR-Foundation/uor-r4)                 | Investigate experimental geometric language models.                        |
+| Project                                                                      | What to explore                                                                               |
+| ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| [Prism Foundry](https://github.com/UOR-Foundation/foundry)                   | Browser-based application building, the organization model and the portal.                    |
+| [Prism Registry](https://github.com/UOR-Foundation/prism-registry)           | Published applications, search, the store and registry storage.                               |
+| [Compression](https://github.com/UOR-Foundation/prism/tree/main/compression) | Encode and recover files with the UORC lossless codec, now part of the Prism repository.      |
+| [MNIST](https://github.com/UOR-Foundation/prismpm/tree/main/examples/mnist)  | Follow a digit classifier from formal model to generated Rust library, now a PrismPM example. |
+| [UOR-R4](https://github.com/UOR-Foundation/uor-r4)                           | Investigate experimental geometric language models.                                           |
 
 Each project documents its own release status and verification limits.
 
@@ -101,10 +101,9 @@ Retired repositories are read-only. The
 gives each one's archive address and, where its work continues, the active
 repository that holds it.
 
-- Most moved to the
-  [Foundation archive](https://github.com/The-UOR-Foundation-Archive).
-- [Prism Webview](https://github.com/UOR-Foundation/prism-webview) was archived
-  in place on 2026-12-22. It has no successor repository.
+- They moved to the
+  [Foundation archive](https://github.com/The-UOR-Foundation-Archive), where
+  their history, issues and pull requests can still be read.
 - UORust was renamed [Lifters](https://github.com/UOR-Foundation/Lifters) on
   2026-12-22. The Rust tool inside it is still called UORust.
 

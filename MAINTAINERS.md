@@ -6,6 +6,10 @@ See [Foundation governance](governance/GOVERNANCE.md) for decision rules.
 
 See the [public role evidence][evidence] for repository observations.
 
+The counts below come from the November 23, 2026 snapshot. The December 2026
+consolidation left 14 active public repositories; see the
+[retired repository list](toc/retired-repositories.md).
+
 ## Organizational ownership
 
 The Foundation policy assigns decisions to UOR Foundation Organization Owners.
@@ -22,7 +26,7 @@ These five accounts had `admin` permission on 38 public repositories:
 
 - [@afflom](https://github.com/afflom)
 - [@Knapp-Kevin](https://github.com/Knapp-Kevin)
-- [@humuhumu33](https://github.com/humuhumu33)
+- [@trinityinvestor](https://github.com/trinityinvestor)
 - [@Casey-allard](https://github.com/Casey-allard)
 - [@usrbinkat](https://github.com/usrbinkat)
 
@@ -40,7 +44,13 @@ See the public evidence for the specific repositories and observed activity.
 
 A CODEOWNERS file does not prove enforced approval requirements.
 
+On December 29, 2026, eight of the 14 active public repositories had a
+`.github/CODEOWNERS` file, and `uor-r4` had `docs/CODEOWNERS`.
+
 Accepted maintainer appointments and their scopes remain **NOT_VERIFIED**.
+
+The [decision log](toc/decisions.md) records a default owner (D16) and the owner
+of `uor-r4` (D5).
 
 ## Contributors
 

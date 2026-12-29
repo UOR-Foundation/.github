@@ -11,8 +11,8 @@ The core set is decided (D4), and Alex Flom answered the phase 2 questions on
 ([his comment on RHA-temp#3](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-7820367741)),
 recorded in D8 to D15. D16 names a default owner. D17 records how the archive
 vote is counted and when a repository can move. D18 sets D17's vote and notice
-aside: the archive moves now on the organization owner's authority. D19 to D30
-record the organization owner's decisions of 2026-12-21 and 2026-12-22 and what
+aside: the archive moves now on the organization owner's authority. D19 to D32
+record the organization owner's decisions from 2026-12-21 to 2026-12-29 and what
 was done under them. Some of those answers settle a gate only in principle and
 name work still to do; each entry says what is left. A row here becomes a
 decision only when its owner has answered. Lifecycle moves outside this
@@ -20,7 +20,8 @@ consolidation still follow the [TOC process](README.md). For the consolidation's
 archive moves, D18 sets the TOC vote aside.
 
 The [retired repository list](retired-repositories.md) names each retired
-repository's archive address and current home.
+repository's archive address and current home. RHA-temp is a private repository,
+so its links open only for members who have access to it.
 
 ## How to read this log
 
@@ -541,7 +542,9 @@ changing an entry's status, never by deleting history.
 
 ### D30. prism-webview is archived in place
 
-- **Status:** Decided and done. It replaces the `prism-webview` part of D19.
+- **Status:** Decided and done. It replaces the `prism-webview` part of D19. On
+  2026-12-23 the archived repository was transferred to the archive
+  organization, which replaces "not transferred" below.
 - **Owner:** Kevin Knapp (organization owner).
 - **Date:** 2026-12-22.
 - **Decision:** `prism-webview` is archived in place in this organization. It is
@@ -551,20 +554,55 @@ changing an entry's status, never by deleting history.
   archived repository, and the published files were still served on that date.
   The site cannot be redeployed without unarchiving the repository.
 - **Source:** Kevin's instruction to the consolidation coordinator on
-  2026-12-22.
+  2026-12-22. The transfer is in the
+  [RHA-temp#3 status of Dec 23](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-8001376481).
+
+### D31. compression folds into prism
+
+- **Status:** Decided and done.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-23.
+- **Decision:** `compression` folds into `prism` as the contained component
+  `compression/`, and the source is archived and transferred to the archive
+  organization.
+- **Done:** [prism#36](https://github.com/UOR-Foundation/prism/pull/36) merged
+  on 2026-12-23. The component's acceptance gate then passed on `prism` main
+  ([run 51245220388](https://github.com/UOR-Foundation/prism/actions/runs/51245220388)),
+  and the source was archived the same day.
+- **Relation to D13:** D13 kept `compression` available as a component "while a
+  measured Prism consumer settles its packaging". It stays available as a
+  component inside `prism`. No measured consumer is on record.
+- **Source:**
+  [RHA-temp#3 status of Dec 23](https://github.com/UOR-Foundation/RHA-temp/issues/3#issuecomment-8001376481).
+
+### D32. mnist folds into prismpm
+
+- **Status:** Decided and done.
+- **Owner:** Kevin Knapp (organization owner).
+- **Date:** 2026-12-29.
+- **Decision:** `mnist` folds into `prismpm` as `examples/mnist/`, and the
+  source is archived and transferred to the archive organization.
+- **Done:** [prismpm#1006](https://github.com/UOR-Foundation/prismpm/pull/1006)
+  and [prismpm#1009](https://github.com/UOR-Foundation/prismpm/pull/1009) merged
+  on 2026-12-28. The source's 15 open issues moved to `prismpm` as #1056 to
+  #1070, its open pull requests were closed with a note, and it was archived on
+  2026-12-29.
+- **What is left:** Alex Flom's unmerged pull requests on the source are linked
+  from the `prismpm` issues they belong to and are not applied.
+  [prismpm#1062](https://github.com/UOR-Foundation/prismpm/issues/1062) binds
+  the example's lock files to a published SDK.
+- **Source:** Kevin's instruction on 2026-12-29.
 
 ## Open
 
-| Gate           | What is still needed                                                                                                                                                                                                                                                                                                                                            | Owner                      |
-| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
-| G3             | The live Console's upstream source, model κ and deployment lineage (D9). No `prism-console` repository exists                                                                                                                                                                                                                                                   | Alex Flom                  |
-| G6             | The conformance gate of the one private repository that stays active (D24)                                                                                                                                                                                                                                                                                      | That repository's owner    |
-| compression    | A measured Prism consumer to settle its packaging (D13). A fold into `prism` is proposed in draft [prism#36](https://github.com/UOR-Foundation/prism/pull/36). It has not merged and the repository is active                                                                                                                                                   | Alex Flom                  |
-| mnist          | Its fold into `prismpm` is proposed in drafts [prismpm#1009](https://github.com/UOR-Foundation/prismpm/pull/1009) and [prismpm#1010](https://github.com/UOR-Foundation/prismpm/pull/1010). They have not merged and the repository is active. The fold waits for the SDK release tracked in [prismpm#194](https://github.com/UOR-Foundation/prismpm/issues/194) | prismpm maintainers        |
-| foundry        | How `foundry` fits the portfolio (D20)                                                                                                                                                                                                                                                                                                                          | Kevin Knapp                |
-| uor-r4         | The merge-back of the work in `Casey-allard/R4` (D5)                                                                                                                                                                                                                                                                                                            | Casey                      |
-| kappa-registry | A hosted demonstration of the OCI and reconciliation behavior in `prism-registry`, and a disposition for the items left open on the archived source (D13, D21)                                                                                                                                                                                                  | prism-registry maintainers |
-| Entry point    | An answer to [#54](https://github.com/UOR-Foundation/.github/issues/54) (D27)                                                                                                                                                                                                                                                                                   | Kevin Knapp                |
+| Gate           | What is still needed                                                                                                                                           | Owner                      |
+| -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| G3             | The live Console's upstream source, model κ and deployment lineage (D9). No `prism-console` repository exists                                                  | Alex Flom                  |
+| G6             | The conformance gate of the one private repository that stays active (D24)                                                                                     | That repository's owner    |
+| foundry        | How `foundry` fits the portfolio (D20)                                                                                                                         | Kevin Knapp                |
+| uor-r4         | The merge-back of the work in `Casey-allard/R4` (D5)                                                                                                           | Casey                      |
+| kappa-registry | A hosted demonstration of the OCI and reconciliation behavior in `prism-registry`, and a disposition for the items left open on the archived source (D13, D21) | prism-registry maintainers |
+| Entry point    | An answer to [#54](https://github.com/UOR-Foundation/.github/issues/54) (D27)                                                                                  | Kevin Knapp                |
 
 ## Closed since 2026-12-18
 
@@ -575,5 +613,7 @@ changing an entry's status, never by deleting history.
 | G7               | D20: the Foundry platform, the portal and Q folded in |
 | Marketing assets | D25: the repository stays independent                 |
 | atlas-core       | D22: folded into `lexlean`                            |
+| compression      | D31: folded into `prism`                              |
+| mnist            | D32: folded into `prismpm`                            |
 
 The questions behind each gate, and the answers, are on RHA-temp#3.
