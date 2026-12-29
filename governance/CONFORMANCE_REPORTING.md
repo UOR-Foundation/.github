@@ -3,8 +3,8 @@
 **Protocol v0.1 | 2026-11-22 | Status: proposed reporting protocol, not a
 certified organization audit.**
 
-This report complements the authoritative
-[Foundation Framework v2.2](GOVERNANCE.md) and the
+This report complements the authoritative [Foundation Framework](GOVERNANCE.md)
+(v2.2 when this was written, v2.3 since 2026-12-10) and the
 [governance operating model](OPERATING_MODEL.md). Its purpose is to answer two
 different questions: **What governance do we intend to apply?** and **Which
 requirements are demonstrated to be in force, on what repository revision?**
@@ -44,6 +44,10 @@ The inventory is not a certification of effective controls or Qortara adoption.
 
 ## Snapshot: initial discovery (2026-11-22)
 
+This section is a dated record. The December 2026 consolidation has since
+retired most of these repositories; the
+[retired repository list](../toc/retired-repositories.md) says where each went.
+
 GitHub repository discovery returned **42 repository records: 39 non-archived
 and 3 archived**, within the linked integration's accessible UOR-Foundation
 scope. The archived names observed were `research`, `atlas-12288` and
@@ -51,13 +55,13 @@ scope. The archived names observed were `research`, `atlas-12288` and
 repository topics/tiers, GitHub rulesets, all Qortara runtime checks and active
 owner attestations have not been verified for all 42.
 
-| Example                                                                 | Source-verified observation                                                                                                                                                                            | What is _not_ established                                                                                                        |
-| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| [Foundation .github](https://github.com/UOR-Foundation/.github)         | Published v2.2 baseline: 4 repository tiers; tier 1–3 PR/status checks; 0 mandatory approving reviews; minimum-file matrix                                                                             | Whether each of the 42 repositories has effective settings conforming to it                                                      |
-| [UOR template](https://github.com/UOR-Foundation/template)              | Qortara managed AGENTS/CLAUDE routing, root governance and security drafts, mandatory genesis paths and Qortara pin JSON exist; root policies say `NOT_ESTABLISHED`; external lock owner-action exists | Owner acceptance of those drafts, completion of the independent lock reconciliation, and operational qualification in all clones |
-| [UORust](https://github.com/UOR-Foundation/UORust)                      | Root GOVERNANCE.md names afflom as accountable owner and requires owner approval plus pinned-SDK acceptance; AGENTS.md includes Qortara routing                                                        | A current authenticated owner decision for each open change or effective GitHub branch-setting readback                          |
-| [Compression](https://github.com/UOR-Foundation/compression/issues/170) | Existing standards PR #171 reported passing job executions but two expected required status checks blocked merge                                                                                       | Whether settings have since been repaired; exact current effective ruleset remains to be read back                               |
-| [Foundry Web](https://github.com/UOR-Foundation/foundry-web/issues/49)  | A known reported mismatch between `bootstrap/acceptance` required contexts and `acceptance` actual contexts                                                                                            | That a ruleset administrator has corrected and independently verified the new contexts                                           |
+| Example                                                                             | Source-verified observation                                                                                                                                                                            | What is _not_ established                                                                                                        |
+| ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| [Foundation .github](https://github.com/UOR-Foundation/.github)                     | Published v2.2 baseline: 4 repository tiers; tier 1–3 PR/status checks; 0 mandatory approving reviews; minimum-file matrix                                                                             | Whether each of the 42 repositories has effective settings conforming to it                                                      |
+| [UOR template](https://github.com/UOR-Foundation/template)                          | Qortara managed AGENTS/CLAUDE routing, root governance and security drafts, mandatory genesis paths and Qortara pin JSON exist; root policies say `NOT_ESTABLISHED`; external lock owner-action exists | Owner acceptance of those drafts, completion of the independent lock reconciliation, and operational qualification in all clones |
+| [UORust](https://github.com/UOR-Foundation/Lifters)                                 | Root GOVERNANCE.md names afflom as accountable owner and requires owner approval plus pinned-SDK acceptance; AGENTS.md includes Qortara routing                                                        | A current authenticated owner decision for each open change or effective GitHub branch-setting readback                          |
+| [Compression](https://github.com/The-UOR-Foundation-Archive/compression/issues/170) | Existing standards PR #171 reported passing job executions but two expected required status checks blocked merge                                                                                       | Whether settings have since been repaired; exact current effective ruleset remains to be read back                               |
+| [Foundry Web](https://github.com/The-UOR-Foundation-Archive/foundry-web/issues/49)  | A known reported mismatch between `bootstrap/acceptance` required contexts and `acceptance` actual contexts                                                                                            | That a ruleset administrator has corrected and independently verified the new contexts                                           |
 
 **Sampling is not certification.** Do not convert the five examples above into a
 foundation-wide pass count. Any repo outside this connected installation also

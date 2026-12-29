@@ -14,6 +14,9 @@ appointment is implied.
   project review.
 - [Organization consolidation decisions](../toc/decisions.md): draft log of the
   gates in the consolidation roadmap, with owner, date and status.
+- [Retired repositories](../toc/retired-repositories.md): directory of archived,
+  renamed and deleted public repositories and where their work lives now. It
+  records observations, not decisions.
 - [Conformance reporting](../governance/CONFORMANCE_REPORTING.md): observable
   governance evidence and reporting.
 - [Governance tooling](../governance/tools/README.md): read-only provider

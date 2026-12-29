@@ -46,7 +46,8 @@ administrator-only settings changes.
    [issue #28](https://github.com/UOR-Foundation/.github/issues/28). Measure
    runner minutes and merge latency only from comparable PRs.
 
-No settings update was made by this code change. The GitHub UI requires
+No settings update was made by this code change. The live rules read on
+2026-12-29 require `lint / markdown` on `main`. The GitHub UI requires
 independent authorization and live review; it is not an atomicity guarantee.
 
 ## Fail-closed boundaries

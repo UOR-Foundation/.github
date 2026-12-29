@@ -90,7 +90,8 @@ the runner emits `acceptance`, the pre-change symptom is a blocked merge even
 though the job ran. The proposed benefit of reconciling the contexts is reliable
 enforced qualification. Its **after** result and ROI remain unmeasured until
 ruleset readback, a qualifying PR and observed run cost prove the improvement.
-See [Foundry Web #49](https://github.com/UOR-Foundation/foundry-web/issues/49).
+See
+[Foundry Web #49](https://github.com/The-UOR-Foundation-Archive/foundry-web/issues/49).
 
 Do not mark a governance improvement finished because its PR is green. Verified
 integration and correct operational behavior are the acceptance boundary.

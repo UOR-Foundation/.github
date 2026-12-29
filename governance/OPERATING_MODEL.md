@@ -52,7 +52,7 @@ evidence, and successful deployment are separate assertions.
 
 **Example of a real distinction:** Framework v2.3 has zero mandatory approving
 reviews in its current tier table.
-[UORust's accepted root governance](https://github.com/UOR-Foundation/UORust/blob/main/GOVERNANCE.md)
+[UORust's accepted root governance](https://github.com/UOR-Foundation/Lifters/blob/main/GOVERNANCE.md)
 additionally requires owner approval and pinned-SDK acceptance. Do not
 generalize either one to all repositories or silently weaken the local policy.
 The
