@@ -44,4 +44,16 @@ If a push was blocked for a secret, or a secret was committed, see
 ## Scope
 
 This policy applies to all repositories under the
-[UOR Foundation](https://github.com/UOR-Foundation) organization.
+[UOR Foundation](https://github.com/UOR-Foundation) organization. It is the
+default reporting, response, and disclosure policy where an independently
+accepted repository-specific policy does not apply. Preserve valid, stronger
+local obligations; escalate unresolved authority under Foundation governance.
+This default does not appoint maintainers or create new supported-version or
+patch commitments.
+
+## Supported versions
+
+Refer to existing authenticated, published release-support commitments where
+present. No additional supported version or patch promise is established by this
+structural alignment; unresolved local version commitments require owner
+resolution.
