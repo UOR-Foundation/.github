@@ -9,6 +9,14 @@ lifecycle process. Preserve their existing authority and amendment boundaries.
 The neutral Template is a reference implementation, not a second policy
 authority.
 
+## Publication boundary
+
+Keep internal working materials separate from public communications. Before
+publishing or committing, verify the intended audience, content, quotations,
+attachments, and links. Do not disclose internal material without appropriate
+authorization; when uncertain, ask. Follow the
+[Foundation publication boundary](governance/GOVERNANCE.md#31-internal-and-public-communications).
+
 ## Governance access
 
 Use the portable path through accepted documents, GitHub records, and checks.
