@@ -50,11 +50,11 @@ Open by default does not mean every working document is public. For all
 Foundation initiatives:
 
 - Keep confidential working materials, private deliberations, personnel matters,
-  proprietary information, and sensitive operational details in authorized private
-  channels.
-- Share public proposals, decisions, technical findings, and reproducible evidence
-  in a form suitable for the intended audience. Distinguish proposed decisions
-  from adopted policy and unverified claims from demonstrated results.
+  proprietary information, and sensitive operational details in authorized
+  private channels.
+- Share public proposals, decisions, technical findings, and reproducible
+  evidence in a form suitable for the intended audience. Distinguish proposed
+  decisions from adopted policy and unverified claims from demonstrated results.
 - Before publishing, review the content, quotations, attachments, links, and
   their destinations for unintended disclosure. Access to internal information
   is not permission to publish it. Obtain authorization from the appropriate
